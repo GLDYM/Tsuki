@@ -15,9 +15,35 @@
 
 ## Compat
 
-- Youkai's Homecoming (unofficial 1.21.1 port)
+- Kaleidoscope Tavern
+  - Tsuki's shaker can now use Kaleidoscope Tavern's shaker (mixology) recipes
+- Every Compat (Wood Good)
+  - Sakura, maple and ume are registered as Every Compat wood types
+  - Existing Tsuki stairs, slabs, fences, gates, pressure plates and buttons are mapped to their wood type
+- Cooking for Blockheads
+  - Tsuki's chopping board, stone mortar, fermenter and distiller can provide kitchen ingredients
+  - Tsuki's common ingredients are exposed through `cookingforblockheads:ingredients`
+- Create: Central Kitchen
+  - Create packagers can unpack cooking pot recipes directly into Tsuki's cooking pot
+  - Create mechanical arms can insert ingredients into and extract meals from Tsuki's cooking pot
+- Create Fluid Logistics
+  - Tsuki's fluid machines are valid targets for the Mechanical Fluid Gun
+  - Fluid packages can fill Tsuki's cooking pot, fermenter, distiller and maple cauldron through their fluid handlers
+- Maid Restaurant
+  - Tsuki's cooking pot is registered as a restaurant work block and cooking capability
+- Better Combat
+  - Katanas, tachi, kodachi, shinai, knives, hammers, pickaxes and the broom now use Better Combat weapon attributes
+- Aquaculture 2 / Tide 2
+  - Their raw and cooked fish are accepted by Tsuki's fish tags and recipes
+- Serene Seasons
+  - Tsuki crops and seeds are assigned to spring, summer, autumn and winter crop tags
+- Diet
+  - Diet group tags are generated from Tsuki's existing TFC FoodInfo nutrient data
+- Youkai's Homecoming (unofficial 1.21.1 port) / Youkais' Feasts
   - Green and black tea leaves are now interchangeable through `c:tea_leaves/green` and `c:tea_leaves/black`
   - Tsuki tea recipes now use the tea leaf tags, so Youkai's Homecoming tea leaves can be used in them
+  - Rice, cabbage, onion, tomato, dough, egg, milk, raw fish, soybean, red bean and grape tags are now shared
+  - Tsuki cooked rice, tofu and natto are exposed to Youkai's corresponding tags
 - Crabber's Delight
   - Tsuki shrimp is now part of `crabbersdelight:raw_seafood`
   - Crabber's Delight shrimp is now accepted by Tsuki's `c:shrimp` recipes

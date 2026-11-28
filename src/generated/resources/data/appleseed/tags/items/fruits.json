@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:grape_green",
+    "tsuki:ume",
+    "tsuki:umeboshi",
+    "tsuki:taro_baked",
+    "tsuki:okinoyaki_plus",
+    "tsuki:okinoyaki_final",
+    "tsuki:lemon",
+    "tsuki:lime",
+    "tsuki:lemon_juice",
+    "tsuki:lime_juice",
+    "tsuki:blackcurrant_juice",
+    "tsuki:orange_juice",
+    "tsuki:fruitsalad",
+    "tsuki:pound_cake",
+    "tsuki:dorayaki",
+    "tsuki:pound_cake_mocha",
+    "tsuki:suikatsugan",
+    "tsuki:chikuzenni",
+    "tsuki:imotaki",
+    "tsuki:noppei_jiru",
+    "tsuki:rice_bamboo",
+    "tsuki:white_stew",
+    "tsuki:taro"
+  ]
+}

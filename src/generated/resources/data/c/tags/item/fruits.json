@@ -7,6 +7,18 @@
     "tsuki:grape_green",
     "tsuki:lemon",
     "tsuki:lime",
-    "tsuki:chestnut"
+    "tsuki:chestnut",
+    {
+      "id": "youkaishomecoming:red_grape",
+      "required": false
+    },
+    {
+      "id": "youkaishomecoming:black_grape",
+      "required": false
+    },
+    {
+      "id": "youkaishomecoming:white_grape",
+      "required": false
+    }
   ]
 }

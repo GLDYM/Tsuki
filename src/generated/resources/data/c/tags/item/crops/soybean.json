@@ -1,5 +1,9 @@
 {
   "values": [
-    "tsuki:soybean"
+    "tsuki:soybean",
+    {
+      "id": "youkaishomecoming:soybean",
+      "required": false
+    }
   ]
 }

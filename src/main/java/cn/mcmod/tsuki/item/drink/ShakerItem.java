@@ -2,6 +2,7 @@ package cn.mcmod.tsuki.item.drink;
 
 import cn.mcmod.tsuki.block.entity.DrinkDisplayBlockEntity;
 import cn.mcmod.tsuki.client.render.item.ShakerRenderer;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.init.RecipeTypeRegistry;
 import cn.mcmod.tsuki.init.item.DrinkRegistry;
 import cn.mcmod.tsuki.recipe.ShakerRecipe;
@@ -36,6 +37,7 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.fml.ModList;
 import software.bernie.geckolib.animatable.GeoItem;
 import software.bernie.geckolib.animatable.client.GeoRenderProvider;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
@@ -412,6 +414,18 @@ public class ShakerItem extends BlockItem implements GeoItem {
             SelectedRecipe candidate = new SelectedRecipe(holder.id().toString(), recipe, slots);
             if (best == null || candidate.ingredientCount() > best.ingredientCount()) {
                 best = candidate;
+            }
+        }
+
+        if (ModList.get().isLoaded("kaleidoscope_tavern")) {
+            Optional<TavernShakerCompat.Match> tavernMatch = TavernShakerCompat.findMatching(level, recipeWrapper);
+            if (tavernMatch.isPresent() && canOutput(inventory, tavernMatch.get().recipe()
+                    .getResultItem(level.registryAccess()))) {
+                TavernShakerCompat.Match match = tavernMatch.get();
+                SelectedRecipe candidate = new SelectedRecipe(match.recipeId(), match.recipe(), match.matchedSlots());
+                if (best == null || candidate.ingredientCount() > best.ingredientCount()) {
+                    best = candidate;
+                }
             }
         }
         return Optional.ofNullable(best);

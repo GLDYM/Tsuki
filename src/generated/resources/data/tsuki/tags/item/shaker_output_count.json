@@ -1,5 +1,45 @@
 {
   "values": [
+    {
+      "id": "kaleidoscope_tavern:wine",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:vodka",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:brandy",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:sakura_wine",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:plum_wine",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:whiskey",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:ice_wine",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:honey_wine",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:rum",
+      "required": false
+    },
+    {
+      "id": "kaleidoscope_tavern:sweet_berry_wine",
+      "required": false
+    },
     "tsuki:soda_water",
     "tsuki:blackcurrant_juice",
     "tsuki:orange_juice",

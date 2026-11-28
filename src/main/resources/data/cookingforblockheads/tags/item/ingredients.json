@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#c:salt",
+    "#c:flour",
+    "#c:grain/rice",
+    "#c:crops/rice",
+    "#c:soysauce",
+    "#c:tofu",
+    "#c:dashi",
+    "#c:cheese",
+    "#c:milk",
+    "#c:water",
+    "#c:dough"
+  ]
+}

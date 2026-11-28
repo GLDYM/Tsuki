@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:rice_crop",
+    "tsuki:rice_crop_root",
+    "tsuki:buckwheat_crop",
+    "tsuki:taro_crop",
+    "tsuki:redbean_crop",
+    "tsuki:soybean_crop",
+    "tsuki:rapeseed_crop",
+    "tsuki:grape_vine",
+    "tsuki:grape_leaves",
+    "tsuki:hops_crop"
+  ]
+}

@@ -156,6 +156,17 @@ dependencies {
     // Lithostitched
     compileOnly "maven.modrinth:lithostitched:${lithostitched_version}"
     runtimeOnly "maven.modrinth:lithostitched:${lithostitched_version}"
+    // Kaleidoscope Tavern
+    compileOnly "maven.modrinth:kaleidoscopetavern:${kaleidoscope_tavern_version}"
+    // Every Compat + Moonlight
+    compileOnly "maven.modrinth:every-compat:${everycompat_version}"
+    compileOnly "maven.modrinth:moonlight:${moonlight_version}"
+    // Create: Central Kitchen
+    compileOnly "maven.modrinth:create-central-kitchen:${create_central_kitchen_version}"
+    compileOnly "curse.maven:create-328085:7963363"
+    // Maid Restaurant + Touhou Little Maid
+    compileOnly "maven.modrinth:maid-restaurant:${maid_restaurant_version}"
+    compileOnly "maven.modrinth:touhou-little-maid:${touhou_little_maid_version}"
 
     // Dev Tools
     // MCMOD Export Tool

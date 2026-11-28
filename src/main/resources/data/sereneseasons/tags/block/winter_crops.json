@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:cabbage_crop",
+    "tsuki:radish_crop",
+    "tsuki:onion_crop"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:cabbage_crop",
+    "tsuki:radish_crop",
+    "tsuki:onion_crop",
+    "tsuki:rapeseed_crop",
+    "tsuki:buckwheat_crop",
+    "tsuki:sunflower_crop",
+    "tsuki:vanilla_crop",
+    "tsuki:hops_crop"
+  ]
+}

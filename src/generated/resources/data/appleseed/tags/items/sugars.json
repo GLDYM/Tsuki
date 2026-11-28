@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:mochi",
+    "tsuki:mochi_toasted",
+    "tsuki:mochi_sakura",
+    "tsuki:ohagi",
+    "tsuki:daifuku",
+    "tsuki:kusa_daifuku",
+    "tsuki:dango",
+    "tsuki:lemon_juice",
+    "tsuki:lime_juice",
+    "tsuki:soda_water",
+    "tsuki:cola",
+    "tsuki:blackcurrant_juice",
+    "tsuki:orange_juice",
+    "tsuki:pudding",
+    "tsuki:pudding_maple",
+    "tsuki:pound_cake",
+    "tsuki:dorayaki",
+    "tsuki:raw_taiyaki",
+    "tsuki:taiyaki",
+    "tsuki:taiyaki_mocha",
+    "tsuki:pudding_mocha",
+    "tsuki:pound_cake_mocha",
+    "#c:sugar"
+  ]
+}
