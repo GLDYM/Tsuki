@@ -27,9 +27,8 @@ import net.neoforged.neoforge.registries.DeferredHolder;
  * existing tfc:food_items provider. Diet itself has no public datagen for its
  * group files, so this provider writes the tags it expects.
  *
- * <p>Diet's bundled tags use both the 1.20-era {@code tags/items} path and the
- * 1.21 {@code tags/item} path depending on the port; writing both keeps the
- * group membership available without touching Diet.</p>
+ * <p>1.21 loads item tags from the singular {@code tags/item} directory; the
+ * legacy {@code tags/items} path is ignored, so only the singular one is generated.</p>
  */
 public final class TsukiDietTagProvider implements DataProvider {
     private static final String DIET_NAMESPACE = "appleseed";
@@ -62,10 +61,8 @@ public final class TsukiDietTagProvider implements DataProvider {
             groups.get(group).forEach(values::add);
             json.add("values", values);
 
-            for (String directory : List.of("tags/item", "tags/items")) {
-                Path path = root.resolve("data/" + DIET_NAMESPACE + "/" + directory + "/" + group + ".json");
-                futures.add(DataProvider.saveStable(cache, json, path));
-            }
+            Path path = root.resolve("data/" + DIET_NAMESPACE + "/tags/item/" + group + ".json");
+            futures.add(DataProvider.saveStable(cache, json, path));
         }
         return CompletableFuture.allOf(futures.toArray(CompletableFuture[]::new));
     }

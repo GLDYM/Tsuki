@@ -2,7 +2,9 @@ package cn.mcmod.tsuki.compat.kaleidoscopetavern;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
+import java.util.WeakHashMap;
 
 import com.github.ysbbbbbb.kaleidoscopetavern.init.ModRecipes;
 
@@ -12,6 +14,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeHolder;
+import net.minecraft.world.item.crafting.RecipeManager;
 import net.minecraft.world.level.Level;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.items.wrapper.RecipeWrapper;
@@ -19,11 +22,16 @@ import net.neoforged.neoforge.items.wrapper.RecipeWrapper;
 /**
  * Bridges Kaleidoscope Tavern's shaker (mixology) recipes into Tsuki's shaker.
  * A player can use Tavern cocktail recipes directly in the Tsuki shaker.
+ * <p>
+ * Tavern recipes are converted lazily and cached per level, so a shaker lookup does not rebuild
+ * every Tavern recipe. The cache is dropped when the level's {@link RecipeManager} instance
+ * changes (world load / datapack reload), which is what NeoForge does on a resource reload.
  */
 public final class TavernShakerCompat {
     public static final String MOD_ID = "kaleidoscope_tavern";
     private static final ResourceLocation COMPAT_ID_PREFIX = ResourceLocation.fromNamespaceAndPath(MOD_ID,
             "shaker/compat");
+    private static final Map<Level, Cache> CACHES = new WeakHashMap<>();
 
     private TavernShakerCompat() {
     }
@@ -31,34 +39,67 @@ public final class TavernShakerCompat {
     public record Match(String recipeId, ShakerRecipe recipe, int[] matchedSlots) {
     }
 
+    private record Candidate(String recipeId, List<Ingredient> ingredients, ItemStack output) {
+    }
+
+    private record Cache(RecipeManager manager, List<Candidate> candidates) {
+    }
+
     public static Optional<Match> findMatching(Level level, RecipeWrapper wrapper) {
         if (level == null || !ModList.get().isLoaded(MOD_ID) || ModRecipes.SHAKER_RECIPE == null) {
             return Optional.empty();
         }
 
-        Match best = null;
-        for (RecipeHolder<com.github.ysbbbbbb.kaleidoscopetavern.crafting.recipe.ShakerRecipe> holder :
-                level.getRecipeManager().getAllRecipesFor(ModRecipes.SHAKER_RECIPE)) {
-            var source = holder.value();
-            int[] slots = findMatchingSlots(source.getIngredients(), wrapper);
+        Candidate best = null;
+        int[] bestSlots = null;
+        for (Candidate candidate : candidates(level)) {
+            int[] slots = findMatchingSlots(candidate.ingredients(), wrapper);
             if (slots == null) {
                 continue;
             }
-            if (best == null || slots.length > best.matchedSlots().length) {
-                best = new Match(compatId(holder.id()).toString(), transform(level, holder.id(), source), slots);
+            if (bestSlots == null || slots.length > bestSlots.length) {
+                best = candidate;
+                bestSlots = slots;
             }
         }
-        return Optional.ofNullable(best);
+
+        if (best == null) {
+            return Optional.empty();
+        }
+        return Optional.of(new Match(best.recipeId(), toRecipe(best), bestSlots));
     }
 
-    private static ShakerRecipe transform(Level level,
-            ResourceLocation sourceId,
-            com.github.ysbbbbbb.kaleidoscopetavern.crafting.recipe.ShakerRecipe source) {
+    private static List<Candidate> candidates(Level level) {
+        RecipeManager manager = level.getRecipeManager();
+        synchronized (CACHES) {
+            Cache cached = CACHES.get(level);
+            if (cached != null && cached.manager() == manager) {
+                return cached.candidates();
+            }
+        }
+
+        List<Candidate> built = new ArrayList<>();
+        for (RecipeHolder<com.github.ysbbbbbb.kaleidoscopetavern.crafting.recipe.ShakerRecipe> holder :
+                manager.getAllRecipesFor(ModRecipes.SHAKER_RECIPE)) {
+            var source = holder.value();
+            built.add(new Candidate(
+                    compatId(holder.id()).toString(),
+                    List.copyOf(source.getIngredients()),
+                    source.getResultItem(level.registryAccess()).copy()));
+        }
+        List<Candidate> candidates = List.copyOf(built);
+        synchronized (CACHES) {
+            CACHES.put(level, new Cache(manager, candidates));
+        }
+        return candidates;
+    }
+
+    private static ShakerRecipe toRecipe(Candidate candidate) {
         ShakerRecipe recipe = new ShakerRecipe();
-        recipe.setId(compatId(sourceId));
+        recipe.setId(ResourceLocation.parse(candidate.recipeId()));
         recipe.inputItems = NonNullList.create();
-        recipe.inputItems.addAll(source.getIngredients());
-        recipe.output = source.getResultItem(level.registryAccess()).copy();
+        recipe.inputItems.addAll(candidate.ingredients());
+        recipe.output = candidate.output().copy();
         recipe.shakeCount = 1;
         return recipe;
     }

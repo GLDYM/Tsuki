@@ -7,15 +7,15 @@
     "#c:raw_fishes/bonito",
     "#tsuki:fishcake",
     {
-      "id": "youkaishomecoming:raw_tuna",
+      "id": "#youkaishomecoming:raw_tuna",
       "required": false
     },
     {
-      "id": "youkaishomecoming:raw_crab",
+      "id": "#youkaishomecoming:raw_crab",
       "required": false
     },
     {
-      "id": "youkaishomecoming:raw_eel",
+      "id": "#youkaishomecoming:raw_eel",
       "required": false
     },
     {

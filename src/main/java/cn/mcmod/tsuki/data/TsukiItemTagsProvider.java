@@ -719,13 +719,13 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
                 .addOptional(ResourceLocation.parse("youkaishomecoming:white_grape"));
 
         this.tag(TsukiItemTags.RAW_FISHES)
-                .addOptional(ResourceLocation.parse("youkaishomecoming:raw_tuna"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:raw_crab"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:raw_eel"));
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:raw_tuna"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:raw_crab"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:raw_eel"));
         this.tag(TsukiItemTags.COOKED_FISHES)
-                .addOptional(ResourceLocation.parse("youkaishomecoming:cooked_tuna"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:cooked_crab"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:cooked_eel"));
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:cooked_tuna"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:cooked_crab"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:cooked_eel"));
 
         this.tag(TsukiItemTags.YOUKAI_COOKED_RICE)
                 .add(FoodRegistry.CUISINES.get(TsukiCuisineSet.RICE_COOKED).get());

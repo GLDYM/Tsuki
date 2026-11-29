@@ -4,15 +4,15 @@
     "#c:cooked_fishes/salmon",
     "#tsuki:fishcake",
     {
-      "id": "youkaishomecoming:cooked_tuna",
+      "id": "#youkaishomecoming:cooked_tuna",
       "required": false
     },
     {
-      "id": "youkaishomecoming:cooked_crab",
+      "id": "#youkaishomecoming:cooked_crab",
       "required": false
     },
     {
-      "id": "youkaishomecoming:cooked_eel",
+      "id": "#youkaishomecoming:cooked_eel",
       "required": false
     },
     {

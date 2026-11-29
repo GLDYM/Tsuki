@@ -3,7 +3,6 @@ package cn.mcmod.tsuki.item.magatama;
 import cn.mcmod.tsuki.compat.curios.CuriosCompat;
 import cn.mcmod.tsuki.init.item.ArmorToolRegistry;
 import cn.mcmod.tsuki.tag.TsukiItemTags;
-import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.WeakHashMap;
@@ -12,23 +11,18 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
 /**
- * Per-player cache of equipped magatama stacks. Items in the hotbar/off-hand
- * mark themselves from {@link Item#inventoryTick}; Curios (which do not tick
- * through the vanilla inventory) are scanned once per player tick. Helpers only
- * read these markers instead of rescanning the hotbar and Curios every call.
+ * Per-player cache of equipped magatama stacks.
+ * <p>
+ * The hotbar, off-hand and Curios inventory are scanned once per player tick; later calls in the
+ * same tick reuse the result. The scan lives here instead of {@link Item#inventoryTick} on purpose:
+ * {@code Player#aiStep} calls {@code Inventory#tick()} only after its own head, so an item-driven
+ * marker would be too late for hooks such as the Yata no Kagami {@code aiStep} patch.
  */
 public final class MagatamaEquipmentCache {
-    private static final int OFFHAND_SLOT = 40;
-    private static final Map<Player, State> STATES = Collections.synchronizedMap(new WeakHashMap<>());
+    private static final int HOTBAR_SIZE = 9;
+    private static final Map<Player, State> STATES = new WeakHashMap<>();
 
     private MagatamaEquipmentCache() {
-    }
-
-    public static void mark(Player player, ItemStack stack, int slotId) {
-        if (stack.isEmpty() || (slotId >= 9 && slotId != OFFHAND_SLOT)) {
-            return;
-        }
-        stateForTick(player).inventory.putIfAbsent(stack.getItem(), stack);
     }
 
     public static boolean isActive(Player player, Item item) {
@@ -57,19 +51,27 @@ public final class MagatamaEquipmentCache {
         }
 
         State refreshed = new State(tick);
-        ItemStack offhand = player.getOffhandItem();
-        if (!offhand.isEmpty()
-                && (offhand.is(TsukiItemTags.MAGATAMAS)
-                        || offhand.is(ArmorToolRegistry.YATA_NO_KAGAMI.get()))) {
-            refreshed.inventory.put(offhand.getItem(), offhand);
+        for (int slot = 0; slot < HOTBAR_SIZE; slot++) {
+            addTracked(refreshed.inventory, player.getInventory().getItem(slot));
         }
-        CuriosCompat.findEquippedStacks(player,
-                stack -> stack.is(TsukiItemTags.MAGATAMAS) || stack.is(ArmorToolRegistry.YATA_NO_KAGAMI.get()))
+        addTracked(refreshed.inventory, player.getOffhandItem());
+        CuriosCompat.findEquippedStacks(player, MagatamaEquipmentCache::isTracked)
                 .forEach(refreshed.curios::putIfAbsent);
         synchronized (STATES) {
             STATES.put(player, refreshed);
         }
         return refreshed;
+    }
+
+    private static void addTracked(Map<Item, ItemStack> target, ItemStack stack) {
+        if (isTracked(stack)) {
+            target.putIfAbsent(stack.getItem(), stack);
+        }
+    }
+
+    private static boolean isTracked(ItemStack stack) {
+        return !stack.isEmpty()
+                && (stack.is(TsukiItemTags.MAGATAMAS) || stack.is(ArmorToolRegistry.YATA_NO_KAGAMI.get()));
     }
 
     private static final class State {

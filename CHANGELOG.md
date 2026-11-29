@@ -6,17 +6,53 @@
 
 - Furnace fuel values now come from the `neoforge:furnace_fuels` data map
   - Data packs can now override or extend these values
+- The Cooking Pot's "stack inputs" option now follows the interacting player's client setting
+  - The preference is sent to the server through a new `tsuki:cooking_pot_stacking` payload, so it also works on dedicated servers
 
 ## Change
 
 - Yata No Kagami noclip no longer redirects `Player#isSpectator()`
   - Re-implemented through `aiStep`, `touch` and `updatePlayerPose` hooks
   - Fixes conflicts with other mods that redirect the same method
+- Fire Blade now ignites the target for 30 seconds instead of 10 minutes
+- Exhausted maple sap logs now revert to normal maple logs on a random tick
+  - Sap logs that can still be tapped stay carved
+- Magatama and Yata No Kagami equipment checks now use a per-player, per-tick cache
+  - Fixes the hotbar and Curios being rescanned on every helper call
+
+## Performance
+
+- Machine tick handlers now run on the server only; clients are updated through block entity sync
+- Shoji outline selection no longer traces the whole view ray
+  - Only the block under the crosshair and its immediate neighbours are checked
+- Shoji panels are no longer rendered outside the view frustum
+- Ambient effects only run their expensive checks after the random gate passes
+  - Foxfire (Kitunebi) and maple spiles no longer look up nearby players/recipes on every rendered frame
+- Repeated rendering work is cached
+  - Drink display model offsets and the stone mortar texture
+- Futon daytime acceleration no longer scans every player in the level each tick
+  - Sleepers are tracked in a set and cleaned up on logout/dimension change
+
+## Bug Fix
+
+- Fixed inventory and block changes running on the client for the Chopping Board, Obon, Shaker, Nabe, Teishoku, Teishoku (Finished) and Broom
+  - These now run on the server only, fixing client-side desync and client-only block destruction
+- Fixed stored items being lost when the Chopping Board / Obon could not put them into a full inventory
+- Fixed the Cooking Pot serving recipe mutating the crafting grid input stack in place
+- Fixed the Cooking Pot sharing meal and container stacks with the item used to place it
+- Fixed the Distiller and Fermenter accepting recipes with more than three results
+  - Recipes with missing `ingredients`/`results` fields no longer crash the game
+- Fixed the Distiller tray support state not updating when the heat source below changes
+- Fixed bamboo not growing because random ticks were never scheduled for it
+- Fixed the Mythic Pickaxe level-up loop hanging when the configured EXP threshold is 1 or lower
+- Fixed the Noren and Teishoku (Finished) blocks being destroyed on the client as well as on the server
+- Fixed Chopping Board cutting particles using `Math.random()` instead of the level's random source
 
 ## Compat
 
 - Kaleidoscope Tavern
   - Tsuki's shaker can now use Kaleidoscope Tavern's shaker (mixology) recipes
+  - Kaleidoscope Tavern's wine, vodka, brandy, whiskey and other alcohols are now recognised as base drinks by Tsuki's shaker
 - Every Compat (Wood Good)
   - Sakura, maple and ume are registered as Every Compat wood types
   - Existing Tsuki stairs, slabs, fences, gates, pressure plates and buttons are mapped to their wood type
@@ -41,14 +77,22 @@
   - Diet group tags are generated from Tsuki's existing TFC FoodInfo nutrient data
 - Youkai's Homecoming (unofficial 1.21.1 port) / Youkais' Feasts
   - Green and black tea leaves are now interchangeable through `c:tea_leaves/green` and `c:tea_leaves/black`
+  - Added the general `c:tea_leaves` tag on top of the green and black sub-tags
   - Tsuki tea recipes now use the tea leaf tags, so Youkai's Homecoming tea leaves can be used in them
-  - Rice, cabbage, onion, tomato, dough, egg, milk, raw fish, soybean, red bean and grape tags are now shared
+  - Rice, cabbage, onion, tomato, cucumber, dough, egg, milk, raw fish, soybean, red bean and grape tags are now shared
+  - Youkai's Homecoming raw and cooked fish (tuna, crab, eel) are now accepted by Tsuki's fish tags
+  - Public `c:` aliases such as `c:foods/raw_fish`, `c:foods/rice`, `c:foods/milk` and `c:milks` are now provided for other mods
   - Tsuki cooked rice, tofu and natto are exposed to Youkai's corresponding tags
 - Crabber's Delight
   - Tsuki shrimp is now part of `crabbersdelight:raw_seafood`
   - Crabber's Delight shrimp is now accepted by Tsuki's `c:shrimp` recipes
 - Thaumaturge 
   - Aspect data for Tsuki's items and the Samurai Illager
+
+## Others
+
+- Optional integrations are declared as compile-only dependencies and only register when every required mod is loaded
+- The compat page in the in-game guide was updated for the new integrations
 
 # Tsuki 1.9.1
 

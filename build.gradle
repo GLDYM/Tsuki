@@ -81,6 +81,10 @@ repositories {
     mavenCentral()
     maven { url = 'https://maven.neoforged.net/releases' }
     maven { url = 'https://maven.minecraftforge.net/' }
+    maven {
+        name = "Create"
+        url = "https://maven.createmod.net"
+    }
     maven { url = 'https://maven.parchmentmc.org' }
     maven { url = "https://maven.theillusivec4.top/" }
     maven {
@@ -163,7 +167,11 @@ dependencies {
     compileOnly "maven.modrinth:moonlight:${moonlight_version}"
     // Create: Central Kitchen
     compileOnly "maven.modrinth:create-central-kitchen:${create_central_kitchen_version}"
-    compileOnly "curse.maven:create-328085:7963363"
+    compileOnly("com.simibubi.create:create-${mc_version}:${create_version}") {
+        // The official jar is self-contained (Ponder/Flywheel/Registrate are jar-jarred);
+        // its POM lists them as runtime dependencies on repositories we do not declare.
+        transitive = false
+    }
     // Maid Restaurant + Touhou Little Maid
     compileOnly "maven.modrinth:maid-restaurant:${maid_restaurant_version}"
     compileOnly "maven.modrinth:touhou-little-maid:${touhou_little_maid_version}"
@@ -174,7 +182,9 @@ dependencies {
     // Loot Info
     runtimeOnly "curse.maven:advanced-loot-info-1205426:7938903"
     // We need a tech mod to test fluid.
-    runtimeOnly "curse.maven:create-328085:7963363"
+    runtimeOnly("com.simibubi.create:create-${mc_version}:${create_version}") {
+        transitive = false
+    }
     runtimeOnly "maven.modrinth:worldedit:7.3.8"
 
     // Guide
