@@ -32,22 +32,15 @@ import cn.mcmod.tsuki.init.item.BlockItemRegistry;
 import cn.mcmod.tsuki.init.item.BucketItemRegistry;
 import cn.mcmod.tsuki.init.MobEffectRegistry;
 
-import cn.mcmod.tsuki.compat.ageratum.TsukiAgeratumCompat;
-import cn.mcmod.tsuki.compat.createcentralkitchen.TsukiCentralKitchenCompat;
-import cn.mcmod.tsuki.compat.guideme.TsukiGuideMeCompat;
-import cn.mcmod.tsuki.compat.guideme.TsukiGuideCompat;
-import cn.mcmod.tsuki.compat.lithostitched.TsukiLithostitchedCompat;
-import cn.mcmod.tsuki.compat.maidrestaurant.TsukiMaidRestaurantCompat;
+import cn.mcmod.tsuki.compat.TsukiCompatRegistry;
 import cn.mcmod.tsuki.network.TsukiNetwork;
 
 import net.minecraft.world.item.Item;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
-import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
-import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
 import org.slf4j.Logger;
 import com.mojang.logging.LogUtils;
@@ -62,7 +55,7 @@ public class Tsuki {
     }
 
     public Tsuki(IEventBus modEventBus, ModContainer modContainer) {
-        modEventBus.addListener(this::onCommonSetup);
+        modEventBus.addListener(TsukiCompatRegistry::onCommonSetup);
         modEventBus.addListener(BlockEntityCapabilityRegistry::register);
         modEventBus.addListener(ItemCapabilityRegistry::register);
         modEventBus.addListener(EntityTypeRegistry::registerAttributes);
@@ -100,34 +93,12 @@ public class Tsuki {
         ItemDataComponentRegistry.DATA_COMPONENTS.register(modEventBus);
         LootModifierRegistry.LOOT_MODIFIER_SERIALIZERS.register(modEventBus);
 
-        if (ModList.get().isLoaded("create_central_kitchen") && ModList.get().isLoaded("create")) {
-            TsukiCentralKitchenCompat.registerArmPoints();
-        }
-
-        if (ModList.get().isLoaded("guideme")) {
-            TsukiGuideMeCompat.register();
-        } else if (ModList.get().isLoaded("ageratum")) {
-            TsukiAgeratumCompat.register();
-        } else {
-            TsukiGuideCompat.register();
-        }
+        TsukiCompatRegistry.init();
 
         modContainer.registerConfig(ModConfig.Type.COMMON, TsukiCommonConfig.SPEC);
         modContainer.registerConfig(ModConfig.Type.CLIENT, TsukiClientConfig.SPEC);
         if (FMLEnvironment.dist == Dist.CLIENT) {
             TsukiClient.registerConfigScreen(modContainer);
-        }
-    }
-
-    private void onCommonSetup(FMLCommonSetupEvent event) {
-        if (ModList.get().isLoaded("lithostitched")) {
-            event.enqueueWork(TsukiLithostitchedCompat::register);
-        }
-        if (ModList.get().isLoaded("create_central_kitchen") && ModList.get().isLoaded("create")) {
-            event.enqueueWork(TsukiCentralKitchenCompat::registerPackagerHandler);
-        }
-        if (ModList.get().isLoaded("maid_restaurant") && ModList.get().isLoaded("touhou_little_maid")) {
-            event.enqueueWork(TsukiMaidRestaurantCompat::register);
         }
     }
 

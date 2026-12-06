@@ -23,8 +23,6 @@
 ## Performance
 
 - Machine tick handlers now run on the server only; clients are updated through block entity sync
-- Shoji outline selection no longer traces the whole view ray
-  - Only the block under the crosshair and its immediate neighbours are checked
 - Shoji panels are no longer rendered outside the view frustum
 - Ambient effects only run their expensive checks after the random gate passes
   - Foxfire (Kitunebi) and maple spiles no longer look up nearby players/recipes on every rendered frame
