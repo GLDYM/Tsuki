@@ -6,15 +6,15 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 import com.github.tartaricacid.touhoulittlemaid.entity.passive.EntityMaid;
+import com.mastermarisa.maid_restaurant.api.CookResult;
 import com.mastermarisa.maid_restaurant.api.ICookCapability;
-import com.mastermarisa.maid_restaurant.capability.CookResult;
 import com.mastermarisa.maid_restaurant.core.recipe.IngredientStack;
 import com.mastermarisa.maid_restaurant.core.tree.RecipeNode;
+import com.mastermarisa.maid_restaurant.core.world.CountedItem;
 import com.mastermarisa.maid_restaurant.core.world.LevelRecipeLookup;
-import com.mastermarisa.maid_restaurant.core.world.MaidWorldView;
 import com.mastermarisa.maid_restaurant.core.world.WorldContext;
-import com.mastermarisa.maid_restaurant.uitls.IngredientUtil;
-import com.mastermarisa.maid_restaurant.uitls.InvUtil;
+import com.mastermarisa.maid_restaurant.utils.IngredientUtil;
+import com.mastermarisa.maid_restaurant.utils.InvUtil;
 
 import cn.mcmod.mmlib.fluid.FluidIngredient;
 import cn.mcmod.tsuki.block.entity.CookingPotBlockEntity;
@@ -31,14 +31,15 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.RecipeType;
+import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 import net.neoforged.neoforge.items.ItemStackHandler;
 
 /**
  * Lets Maid Restaurant treat the Tsuki cooking pot as a work block and cook
- * Tsuki's pot recipes (including recipes bridged from Farmer's Delight and
- * Kaleidoscope Cookery).
+ * Tsuki's native pot recipes. Recipes that need a fluid are supported only when
+ * the pot already contains the required fluid; the maid does not fill tanks.
  */
 public final class TsukiCookingPotCapability implements ICookCapability {
     public static final ResourceLocation ID = ResourceLocation.fromNamespaceAndPath("tsuki", "cooking_pot");
@@ -76,6 +77,9 @@ public final class TsukiCookingPotCapability implements ICookCapability {
         if (!container.isEmpty()) {
             Ingredient cached = CONTAINER_INGREDIENTS.get(container.getItem());
             if (cached != null && IngredientUtil.equals(stack.getIngredient(), cached)) {
+                // One serving container is consumed per produced meal. The
+                // recipe's container stack itself describes the container, not
+                // the number of meals produced by one craft.
                 return output;
             }
         }
@@ -83,20 +87,20 @@ public final class TsukiCookingPotCapability implements ICookCapability {
     }
 
     @Override
-    public List<ItemStack> getExistedInputs(ServerLevel level, BlockPos pos, RecipeNode node) {
-        List<ItemStack> inputs = new ArrayList<>();
+    public List<CountedItem> getExistedInputs(ServerLevel level, BlockPos pos, RecipeNode node) {
+        List<CountedItem> inputs = new ArrayList<>();
         if (level.getBlockEntity(pos) instanceof CookingPotBlockEntity pot) {
             ItemStackHandler inventory = pot.getInventory();
             for (int i = CookingPotBlockEntity.SLOT_INPUT_START;
                     i < CookingPotBlockEntity.SLOT_INPUT_START + CookingPotBlockEntity.SLOT_INPUT_COUNT; i++) {
                 ItemStack stack = inventory.getStackInSlot(i);
                 if (!stack.isEmpty()) {
-                    inputs.add(stack.copy());
+                    inputs.add(CountedItem.of(stack));
                 }
             }
             ItemStack container = inventory.getStackInSlot(CookingPotBlockEntity.SLOT_CONTAINER_INPUT);
             if (!container.isEmpty()) {
-                inputs.add(container.copy());
+                inputs.add(CountedItem.of(container));
             }
         }
         return inputs;
@@ -114,11 +118,13 @@ public final class TsukiCookingPotCapability implements ICookCapability {
         }
 
         CookingPotRecipe recipe = (CookingPotRecipe) node.getRecipe(LevelRecipeLookup.of(level));
-        if (recipe == null || recipe.getRequiredFluid() != FluidIngredient.EMPTY) {
+        if (recipe == null
+                || recipe.getResultItem(level.registryAccess()).isEmpty()
+                || !hasRequiredFluid(pot, recipe)) {
             return CookResult.INTERRUPTED;
         }
 
-        int required = node.calculateCount(new WorldContext(MaidWorldView.of(maid), LevelRecipeLookup.of(level)));
+        int required = node.calculateCount(WorldContext.of(maid, level));
         if (required <= 0) {
             return CookResult.DONE;
         }
@@ -241,6 +247,15 @@ public final class TsukiCookingPotCapability implements ICookCapability {
         pot.setChanged();
         maid.swing(InteractionHand.MAIN_HAND);
         return CookResult.PROGRESS;
+    }
+
+    private static boolean hasRequiredFluid(CookingPotBlockEntity pot, CookingPotRecipe recipe) {
+        FluidStack fluid = pot.getFluidHandler(null).getFluidInTank(0);
+        FluidIngredient required = recipe.getRequiredFluid();
+        if (required == FluidIngredient.EMPTY) {
+            return fluid.isEmpty();
+        }
+        return required.test(fluid);
     }
 
     private static boolean ensureContainer(EntityMaid maid, IItemHandler maidInv, ItemStackHandler inventory,

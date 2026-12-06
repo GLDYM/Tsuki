@@ -19,6 +19,7 @@ import cn.mcmod.tsuki.compat.farmersdelight.FDCookingPotCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCChoppingBoardCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCPotCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCCookingPotCompat;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.init.RecipeTypeRegistry;
 import cn.mcmod.tsuki.init.block.BlockRegistry;
 import cn.mcmod.tsuki.init.item.ArmorToolRegistry;
@@ -95,6 +96,9 @@ public class ModEmiPlugin implements EmiPlugin {
         for (RecipeHolder<ShakerRecipe> holder : registry.getRecipeManager()
                 .getAllRecipesFor(RecipeTypeRegistry.SHAKER_RECIPE_TYPE.get())) {
             registry.addRecipe(EmiShakerRecipe.of(holder.id(), holder.value()));
+        }
+        for (ShakerRecipe recipe : TavernShakerCompat.getAllForJei(mc.level)) {
+            registry.addRecipe(EmiShakerRecipe.of(toSyncId(recipe.getId()), recipe));
         }
 
         for (RecipeHolder<ChoppingRecipe> holder : registry.getRecipeManager()

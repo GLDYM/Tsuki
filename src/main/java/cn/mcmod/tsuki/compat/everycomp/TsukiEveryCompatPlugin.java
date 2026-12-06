@@ -15,6 +15,7 @@ import static net.mehvahdjukaar.moonlight.api.set.wood.VanillaWoodChildKeys.WOOD
 import net.mehvahdjukaar.every_compat.api.ECPlugin;
 import net.mehvahdjukaar.every_compat.api.EveryCompatPlugin;
 import net.mehvahdjukaar.every_compat.api.PluginEvent;
+import net.mehvahdjukaar.moonlight.api.set.leaves.LeavesTypeRegistry;
 import net.mehvahdjukaar.moonlight.api.set.wood.WoodTypeRegistry;
 import net.minecraft.resources.ResourceLocation;
 
@@ -46,6 +47,13 @@ public final class TsukiEveryCompatPlugin implements EveryCompatPlugin {
                 "ume_wood", "stripped_ume_wood", "umeleaves", "ume_sapling",
                 "stairs_plank_ume", "slab_plank_ume", "fence_plank_ume",
                 "fence_gate_plank_ume", "pressure_plate_plank_ume", "button_plank_ume");
+
+        registerLeaves("sakura", "sakuraleaves", "sakura_sapling", "sakura");
+        registerLeaves("maple_red", "mapleleaves_red", "maple_sapling_red", "maple");
+        registerLeaves("maple_green", "mapleleaves_green", "maple_sapling_green", "maple");
+        registerLeaves("maple_yellow", "mapleleaves_yellow", "maple_sapling_yellow", "maple");
+        registerLeaves("maple_orange", "mapleleaves_orange", "maple_sapling_orange", "maple");
+        registerLeaves("ume", "umeleaves", "ume_sapling", "ume");
     }
 
     private static void registerWood(String wood, String planks, String log, String strippedLog,
@@ -66,6 +74,14 @@ public final class TsukiEveryCompatPlugin implements EveryCompatPlugin {
                 .childBlock(FENCE_GATE, id(fenceGate))
                 .childBlock(PRESSURE_PLATE, id(pressurePlate))
                 .childBlock(BUTTON, id(button));
+        finder.build();
+    }
+
+    private static void registerLeaves(String leavesType, String leavesBlock, String sapling, String woodType) {
+        var finder = LeavesTypeRegistry.INSTANCE.addSimpleFinder(MOD_ID, leavesType)
+                .leaves(id(leavesBlock))
+                .equivalentWood(MOD_ID + ":" + woodType);
+        finder.childItem(SAPLING, id(sapling));
         finder.build();
     }
 

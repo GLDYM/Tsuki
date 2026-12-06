@@ -7,6 +7,8 @@ import java.util.Optional;
 import java.util.WeakHashMap;
 
 import com.github.ysbbbbbb.kaleidoscopetavern.init.ModRecipes;
+import com.github.ysbbbbbb.kaleidoscopetavern.item.BottleBlockItem;
+import com.github.ysbbbbbb.kaleidoscopetavern.item.IHasContainer;
 
 import cn.mcmod.tsuki.recipe.ShakerRecipe;
 import net.minecraft.core.NonNullList;
@@ -67,6 +69,46 @@ public final class TavernShakerCompat {
             return Optional.empty();
         }
         return Optional.of(new Match(best.recipeId(), toRecipe(best), bestSlots));
+    }
+
+    /**
+     * Returns the container item Tavern expects for a produced drink, so Tsuki's
+     * shaker can pour it into a display instead of leaving the output stuck.
+     */
+    public static ItemStack getRequiredContainer(ItemStack stack) {
+        if (stack.isEmpty() || !ModList.get().isLoaded(MOD_ID)) {
+            return ItemStack.EMPTY;
+        }
+        if (stack.getItem() instanceof IHasContainer container) {
+            return container.getContainerItem().getDefaultInstance();
+        }
+        return ItemStack.EMPTY;
+    }
+
+    /**
+     * Tavern gates its own shaker on brew level. Tsuki must apply the same gate,
+     * otherwise low-quality bottles can be used as base drinks.
+     */
+    public static boolean isValidShakerIngredient(ItemStack stack) {
+        if (stack.isEmpty() || !ModList.get().isLoaded(MOD_ID)) {
+            return true;
+        }
+        if (stack.getItem() instanceof BottleBlockItem) {
+            return BottleBlockItem.isValidForShaker(stack);
+        }
+        return true;
+    }
+
+    /** All bridged recipes, for JEI/EMI display. */
+    public static List<ShakerRecipe> getAllForJei(Level level) {
+        if (level == null || !ModList.get().isLoaded(MOD_ID) || ModRecipes.SHAKER_RECIPE == null) {
+            return List.of();
+        }
+        List<ShakerRecipe> recipes = new ArrayList<>();
+        for (Candidate candidate : candidates(level)) {
+            recipes.add(toRecipe(candidate));
+        }
+        return recipes;
     }
 
     private static List<Candidate> candidates(Level level) {

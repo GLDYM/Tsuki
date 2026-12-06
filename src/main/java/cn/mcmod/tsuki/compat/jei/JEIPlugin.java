@@ -12,6 +12,7 @@ import cn.mcmod.tsuki.compat.farmersdelight.FDChoppingBoardCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCChoppingBoardCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCPotCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCCookingPotCompat;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.compat.jei.category.ChoppingCategory;
 import cn.mcmod.tsuki.compat.jei.category.CookingPotCategory;
 import cn.mcmod.tsuki.compat.jei.category.DistillerCategory;
@@ -118,7 +119,10 @@ public class JEIPlugin implements IModPlugin {
                 findRecipesByType(RecipeTypeRegistry.STONE_MORTAR_RECIPE_TYPE.get()));
         registration.addRecipes(FERMENTER_JEI_TYPE, findRecipesByType(RecipeTypeRegistry.FERMENTER_RECIPE_TYPE.get()));
         registration.addRecipes(DISTILLER_JEI_TYPE, findRecipesByType(RecipeTypeRegistry.DISTILLER_RECIPE_TYPE.get()));
-        registration.addRecipes(SHAKER_JEI_TYPE, findRecipesByType(RecipeTypeRegistry.SHAKER_RECIPE_TYPE.get()));
+        List<ShakerRecipe> shakerRecipes = new java.util.ArrayList<>(
+                findRecipesByType(RecipeTypeRegistry.SHAKER_RECIPE_TYPE.get()));
+        shakerRecipes.addAll(TavernShakerCompat.getAllForJei(MC.level));
+        registration.addRecipes(SHAKER_JEI_TYPE, shakerRecipes);
         List<ChoppingRecipe> choppingRecipes = new java.util.ArrayList<>(
                 findRecipesByType(RecipeTypeRegistry.CHOPPING_RECIPE_TYPE.get()));
         choppingRecipes.addAll(FDChoppingBoardCompat.getAllForJei(MC.level));

@@ -1,5 +1,6 @@
 package cn.mcmod.tsuki.compat;
 
+import cn.mcmod.tsuki.Tsuki;
 import cn.mcmod.tsuki.compat.ageratum.TsukiAgeratumCompat;
 import cn.mcmod.tsuki.compat.createcentralkitchen.TsukiCentralKitchenCompat;
 import cn.mcmod.tsuki.compat.guideme.TsukiGuideCompat;
@@ -26,7 +27,7 @@ public final class TsukiCompatRegistry {
      */
     public static void init() {
         if (isLoaded("create_central_kitchen", "create")) {
-            TsukiCentralKitchenCompat.registerArmPoints();
+            runSafely("create_central_kitchen arm points", TsukiCentralKitchenCompat::registerArmPoints);
         }
         initGuide();
     }
@@ -34,23 +35,33 @@ public final class TsukiCompatRegistry {
     /** Runs on {@link FMLCommonSetupEvent}. */
     public static void onCommonSetup(FMLCommonSetupEvent event) {
         if (isLoaded("lithostitched")) {
-            event.enqueueWork(TsukiLithostitchedCompat::register);
+            event.enqueueWork(() -> runSafely("lithostitched", TsukiLithostitchedCompat::register));
         }
         if (isLoaded("create_central_kitchen", "create")) {
-            event.enqueueWork(TsukiCentralKitchenCompat::registerPackagerHandler);
+            event.enqueueWork(() -> runSafely("create_central_kitchen packager",
+                    TsukiCentralKitchenCompat::registerPackagerHandler));
         }
         if (isLoaded("maid_restaurant", "touhou_little_maid")) {
-            event.enqueueWork(TsukiMaidRestaurantCompat::register);
+            event.enqueueWork(() -> runSafely("maid_restaurant", TsukiMaidRestaurantCompat::register));
         }
     }
 
     private static void initGuide() {
         if (isLoaded("guideme")) {
-            TsukiGuideMeCompat.register();
+            runSafely("guideme", TsukiGuideMeCompat::register);
         } else if (isLoaded("ageratum")) {
-            TsukiAgeratumCompat.register();
+            runSafely("ageratum", TsukiAgeratumCompat::register);
         } else {
-            TsukiGuideCompat.register();
+            runSafely("fallback guide", TsukiGuideCompat::register);
+        }
+    }
+
+    private static void runSafely(String integration, Runnable action) {
+        try {
+            action.run();
+        } catch (Throwable throwable) {
+            Tsuki.getLogger().error("Failed to initialize {} compatibility; continuing without it", integration,
+                    throwable);
         }
     }
 

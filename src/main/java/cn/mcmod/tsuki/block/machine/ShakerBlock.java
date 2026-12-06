@@ -1,7 +1,9 @@
 package cn.mcmod.tsuki.block.machine;
 
 import cn.mcmod.tsuki.block.entity.ShakerBlockEntity;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.init.block.BlockEntityRegistry;
+import net.neoforged.fml.ModList;
 import cn.mcmod.tsuki.init.item.DrinkRegistry;
 import cn.mcmod.tsuki.init.item.enums.TsukiWineBottleSet;
 import cn.mcmod.tsuki.item.drink.DrinkItem;
@@ -177,7 +179,9 @@ public class ShakerBlock extends BaseEntityBlock {
             ShakerBlockEntity shaker) {
         ItemStack heldStack = player.getItemInHand(hand);
         int emptySlot = shaker.findFirstEmptyInputSlot();
-        if (emptySlot < 0 || heldStack.isEmpty() || heldStack.is(TsukiItemTags.INGREDIENT_BLACKLIST)) {
+        if (emptySlot < 0 || heldStack.isEmpty() || heldStack.is(TsukiItemTags.INGREDIENT_BLACKLIST)
+                || (ModList.get().isLoaded("kaleidoscope_tavern")
+                        && !TavernShakerCompat.isValidShakerIngredient(heldStack))) {
             return false;
         }
 

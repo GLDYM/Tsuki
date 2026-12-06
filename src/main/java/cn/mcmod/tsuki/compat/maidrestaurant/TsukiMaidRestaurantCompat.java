@@ -1,6 +1,6 @@
 package cn.mcmod.tsuki.compat.maidrestaurant;
 
-import com.mastermarisa.maid_restaurant.capability.CapabilityRegistry;
+import com.mastermarisa.maid_restaurant.core.cook.CookCapabilityRegistry;
 
 import net.neoforged.fml.ModList;
 
@@ -15,6 +15,6 @@ public final class TsukiMaidRestaurantCompat {
     }
 
     public static void register() {
-        CapabilityRegistry.register(new TsukiCookingPotCapability());
+        CookCapabilityRegistry.register(new TsukiCookingPotCapability());
     }
 }

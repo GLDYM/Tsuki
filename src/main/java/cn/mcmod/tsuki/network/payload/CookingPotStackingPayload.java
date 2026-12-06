@@ -14,7 +14,7 @@ import net.neoforged.neoforge.network.handling.IPayloadContext;
  * the client preference instead of reading the client-only config spec.
  */
 public record CookingPotStackingPayload(boolean allowStacking) implements CustomPacketPayload {
-    public static final String KEY = "TsukiAllowCookingPotStacking";
+    public static final String KEY = Tsuki.MODID + ":allow_cooking_pot_stacking";
     public static final Type<CookingPotStackingPayload> TYPE = new Type<>(
             ResourceLocation.fromNamespaceAndPath(Tsuki.MODID, "cooking_pot_stacking"));
     public static final StreamCodec<ByteBuf, CookingPotStackingPayload> STREAM_CODEC = StreamCodec.of(

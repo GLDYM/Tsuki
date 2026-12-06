@@ -268,6 +268,16 @@ public class ShakerItem extends BlockItem implements GeoItem {
         if (!inventory.getStackInSlot(ShakerDataHelper.SLOT_OUTPUT).isEmpty()) {
             return new ValidationResult(false, Component.translatable("item.tsuki.shaker.output_not_empty"));
         }
+        if (ModList.get().isLoaded("kaleidoscope_tavern")) {
+            for (int slot = ShakerDataHelper.SLOT_INPUT_START; slot < ShakerDataHelper.SLOT_INPUT_START
+                    + ShakerDataHelper.SLOT_INPUT_COUNT; ++slot) {
+                ItemStack slotStack = inventory.getStackInSlot(slot);
+                if (!slotStack.isEmpty() && !TavernShakerCompat.isValidShakerIngredient(slotStack)) {
+                    return new ValidationResult(false,
+                            Component.translatable("message.kaleidoscope_tavern.shaker.brew_level_too_low"));
+                }
+            }
+        }
         if (countBaseDrinkInputs(inventory) <= 0) {
             return new ValidationResult(false, Component.translatable("item.tsuki.shaker.no_alcohol"));
         }
@@ -313,7 +323,9 @@ public class ShakerItem extends BlockItem implements GeoItem {
     }
 
     private boolean isBaseDrinkInput(ItemStack stack) {
-        return stack.is(TsukiItemTags.SHAKER_OUTPUT_COUNT);
+        return stack.is(TsukiItemTags.SHAKER_OUTPUT_COUNT)
+                && (!ModList.get().isLoaded("kaleidoscope_tavern")
+                        || TavernShakerCompat.isValidShakerIngredient(stack));
     }
 
     private void triggerShakeStart(Player player, ItemStack stack, ServerLevel level) {

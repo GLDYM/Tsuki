@@ -29,9 +29,12 @@ import net.neoforged.neoforge.registries.DeferredHolder;
  *
  * <p>1.21 loads item tags from the singular {@code tags/item} directory; the
  * legacy {@code tags/items} path is ignored, so only the singular one is generated.</p>
+ *
+ * <p>Both known 1.21.1 Diet forks are covered: AppleSeed Edition uses
+ * {@code appleseed}, while Diet Revived uses {@code diet}.</p>
  */
 public final class TsukiDietTagProvider implements DataProvider {
-    private static final String DIET_NAMESPACE = "appleseed";
+    private static final List<String> DIET_NAMESPACES = List.of("appleseed", "diet");
     private static final List<String> GROUPS = List.of("fruits", "vegetables", "proteins", "grains", "sugars");
 
     private final PackOutput output;
@@ -54,15 +57,17 @@ public final class TsukiDietTagProvider implements DataProvider {
 
         Path root = output.getOutputFolder();
         List<CompletableFuture<?>> futures = new java.util.ArrayList<>();
-        for (String group : GROUPS) {
-            JsonObject json = new JsonObject();
-            json.addProperty("replace", false);
-            JsonArray values = new JsonArray();
-            groups.get(group).forEach(values::add);
-            json.add("values", values);
+        for (String namespace : DIET_NAMESPACES) {
+            for (String group : GROUPS) {
+                JsonObject json = new JsonObject();
+                json.addProperty("replace", false);
+                JsonArray values = new JsonArray();
+                groups.get(group).forEach(values::add);
+                json.add("values", values);
 
-            Path path = root.resolve("data/" + DIET_NAMESPACE + "/tags/item/" + group + ".json");
-            futures.add(DataProvider.saveStable(cache, json, path));
+                Path path = root.resolve("data/" + namespace + "/tags/item/" + group + ".json");
+                futures.add(DataProvider.saveStable(cache, json, path));
+            }
         }
         return CompletableFuture.allOf(futures.toArray(CompletableFuture[]::new));
     }
@@ -75,6 +80,9 @@ public final class TsukiDietTagProvider implements DataProvider {
                 continue;
             }
             FoodInfo info = foodLike.getFoodInfo();
+            if (info == null) {
+                continue;
+            }
             ResourceLocation id = BuiltInRegistries.ITEM.getKey(item);
             if (id == null) {
                 continue;
