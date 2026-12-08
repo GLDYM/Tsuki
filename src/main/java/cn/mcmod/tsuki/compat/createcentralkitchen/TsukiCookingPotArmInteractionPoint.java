@@ -6,16 +6,15 @@ import com.simibubi.create.content.kinetics.mechanicalArm.ArmInteractionPointTyp
 
 import cn.mcmod.tsuki.block.entity.CookingPotBlockEntity;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
-import net.neoforged.neoforge.items.IItemHandler;
 import org.jetbrains.annotations.Nullable;
 
 /**
- * Lets Create mechanical arms insert ingredients into and extract finished
- * meals from the Tsuki cooking pot, using Central Kitchen's arm point registry.
+ * Lets Create mechanical arms supply serving containers to and extract finished
+ * meals from the Tsuki cooking pot, mirroring Central Kitchen's Farmer's Delight
+ * cooking pot integration.
  */
 public final class TsukiCookingPotArmInteractionPoint extends ArmInteractionPoint {
     public TsukiCookingPotArmInteractionPoint(ArmInteractionPointType type, Level level, BlockPos pos,
@@ -26,12 +25,7 @@ public final class TsukiCookingPotArmInteractionPoint extends ArmInteractionPoin
     @Override
     public ItemStack insert(ArmBlockEntity armBlockEntity, ItemStack stack, boolean simulate) {
         if (level.getBlockEntity(pos) instanceof CookingPotBlockEntity pot) {
-            IItemHandler inputs = pot.getItemHandler(Direction.UP);
-            ItemStack remainder = stack;
-            for (int i = 0; i < inputs.getSlots() && !remainder.isEmpty(); i++) {
-                remainder = inputs.insertItem(i, remainder, simulate);
-            }
-            return remainder;
+            return pot.getInventory().insertItem(CookingPotBlockEntity.SLOT_CONTAINER_INPUT, stack, simulate);
         }
         return stack;
     }

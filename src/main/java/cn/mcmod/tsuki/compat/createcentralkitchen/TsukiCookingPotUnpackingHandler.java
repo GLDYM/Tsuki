@@ -1,11 +1,8 @@
 package cn.mcmod.tsuki.compat.createcentralkitchen;
 
-import cn.mcmod.mmlib.fluid.FluidIngredient;
 import cn.mcmod.tsuki.init.RecipeTypeRegistry;
-import cn.mcmod.tsuki.recipe.CookingPotRecipe;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
 import net.neoforged.neoforge.capabilities.Capabilities;
@@ -14,8 +11,12 @@ import org.jetbrains.annotations.Nullable;
 import plus.dragons.createcentralkitchen.common.packager.ShapelessUnpackingHandler;
 
 /**
- * Allows Create packagers to unpack a recipe's ingredients into Tsuki's cooking pot
+ * Allows Create packagers to unpack a recipe's item ingredients into Tsuki's cooking pot
  * through its top input inventory.
+ * <p>
+ * Recipes are not filtered by their fluid requirement: the packager only ships the item
+ * ingredients, while the fluid can be supplied separately (for example by Create Fluid
+ * Logistics' fluid packages).
  */
 public final class TsukiCookingPotUnpackingHandler extends ShapelessUnpackingHandler {
     public TsukiCookingPotUnpackingHandler() {
@@ -30,11 +31,5 @@ public final class TsukiCookingPotUnpackingHandler extends ShapelessUnpackingHan
     @Override
     protected RecipeType<?> getRecipeType() {
         return RecipeTypeRegistry.COOKING_RECIPE_TYPE.get();
-    }
-
-    @Override
-    protected boolean acceptsRecipe(Level level, BlockPos pos, Recipe<?> recipe) {
-        return recipe instanceof CookingPotRecipe cookingPot
-                && cookingPot.getRequiredFluid() == FluidIngredient.EMPTY;
     }
 }

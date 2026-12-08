@@ -282,6 +282,14 @@ public class StoneMortarBlockEntity extends SyncedBlockEntity implements MenuPro
         return inventory;
     }
 
+    public int getRecipeTime() {
+        return recipeTime;
+    }
+
+    public int getRecipeTimeTotal() {
+        return recipeTimeTotal;
+    }
+
     public NonNullList<ItemStack> getDroppableInventory() {
         NonNullList<ItemStack> drops = NonNullList.create();
         for (int i = 0; i < 6; ++i) {

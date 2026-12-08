@@ -19,6 +19,7 @@
   - Sap logs that can still be tapped stay carved
 - Magatama and Yata No Kagami equipment checks now use a per-player, per-tick cache
   - Fixes the hotbar and Curios being rescanned on every helper call
+  - Magatama and Yata No Kagami are now also detected in the offhand
 
 ## Performance
 
@@ -30,6 +31,7 @@
   - Drink display model offsets and the stone mortar texture
 - Futon daytime acceleration no longer scans every player in the level each tick
   - Sleepers are tracked in a set and cleaned up on logout/dimension change
+- Curios integration resolves the mod-loaded state once instead of on every equipment check
 
 ## Bug Fix
 
@@ -45,34 +47,44 @@
 - Fixed the Mythic Pickaxe level-up loop hanging when the configured EXP threshold is 1 or lower
 - Fixed the Noren and Teishoku (Finished) blocks being destroyed on the client as well as on the server
 - Fixed Chopping Board cutting particles using `Math.random()` instead of the level's random source
+- Fixed Maid Restaurant using one cached container ingredient for every item with the same container item, ignoring item components
+- Maid Restaurant now collects finished output before checking heat/fluid, so a cold or fluid-mismatched machine does not strand meals
 
 ## Compat
 
 - Kaleidoscope Tavern
   - Tsuki's shaker can now use Kaleidoscope Tavern's shaker (mixology) recipes
-  - Kaleidoscope Tavern's wine, vodka, brandy, whiskey and other alcohols are now recognised as base drinks by Tsuki's shaker
+  - Tavern recipes allow extra shaker inputs and bypass Tsuki's native base/flavour rules when a Tavern recipe matches
+  - Kaleidoscope Tavern spirits are recognised as base drinks dynamically through their bottle type and brew level, so new Tavern spirits work without a hard-coded list
 - Every Compat (Wood Good)
-  - Sakura, maple and ume are registered as Every Compat wood types
+  - Sakura, maple, ume and bamboo are registered as Every Compat wood types
   - Existing Tsuki stairs, slabs, fences, gates, pressure plates and buttons are mapped to their wood type
 - Cooking for Blockheads
-  - Tsuki's chopping board, stone mortar, fermenter and distiller can provide kitchen ingredients
+  - Tsuki's chopping board, stone mortar, fermenter, distiller and cooking pot can provide kitchen ingredients
   - Tsuki's common ingredients are exposed through `cookingforblockheads:ingredients`
 - Create: Central Kitchen
   - Create packagers can unpack cooking pot recipes directly into Tsuki's cooking pot
-  - Create mechanical arms can insert ingredients into and extract meals from Tsuki's cooking pot
+  - Create mechanical arms can insert serving containers into and extract meals from Tsuki's cooking pot
+    - Mirrors Central Kitchen's Farmer's Delight cooking pot arm point
+  - Packagers can unpack the item ingredients of cooking pot recipes that also require a fluid, because the fluid can be supplied separately (for example by Create Fluid Logistics)
 - Create Fluid Logistics
   - Tsuki's fluid machines are valid targets for the Mechanical Fluid Gun
   - Fluid packages can fill Tsuki's cooking pot, fermenter, distiller and maple cauldron through their fluid handlers
+- Jade
+  - The stone mortar now shows its recipe progress in the tooltip
 - Maid Restaurant
   - Tsuki's cooking pot is registered as a restaurant work block and cooking capability
+  - The chopping board, shaker, fermenter, distiller and stone mortar now also expose Maid Restaurant cooking capabilities
 - Better Combat
   - Katanas, tachi, kodachi, shinai, knives, hammers, pickaxes and the broom now use Better Combat weapon attributes
 - Aquaculture 2 / Tide 2
   - Their raw and cooked fish are accepted by Tsuki's fish tags and recipes
 - Serene Seasons
   - Tsuki crops and seeds are assigned to spring, summer, autumn and winter crop tags
+  - Sakura and ume saplings are limited to spring, and maple saplings to autumn
 - Diet
   - Diet group tags are generated from Tsuki's existing TFC FoodInfo nutrient data
+  - Sugar classification is indirected through `tsuki:diet_sugars`, which data packs can replace to override the defaults
 - Youkai's Homecoming (unofficial 1.21.1 port) / Youkais' Feasts
   - Green and black tea leaves are now interchangeable through `c:tea_leaves/green` and `c:tea_leaves/black`
   - Added the general `c:tea_leaves` tag on top of the green and black sub-tags
@@ -81,11 +93,12 @@
   - Youkai's Homecoming raw and cooked fish (tuna, crab, eel) are now accepted by Tsuki's fish tags
   - Public `c:` aliases such as `c:foods/raw_fish`, `c:foods/rice`, `c:foods/milk` and `c:milks` are now provided for other mods
   - Tsuki cooked rice, tofu and natto are exposed to Youkai's corresponding tags
+  - Cucumber, soybean and grape compatibility now uses the shared/common item tags where Youkai provides them
 - Crabber's Delight
   - Tsuki shrimp is now part of `crabbersdelight:raw_seafood`
   - Crabber's Delight shrimp is now accepted by Tsuki's `c:shrimp` recipes
-- Thaumaturge 
-  - Aspect data for Tsuki's items and the Samurai Illager
+- Thaumaturge
+  - Generated aspect data for all Tsuki items and entities
 
 ## Others
 

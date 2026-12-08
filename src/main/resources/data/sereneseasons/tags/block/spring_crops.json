@@ -8,6 +8,8 @@
     "tsuki:buckwheat_crop",
     "tsuki:sunflower_crop",
     "tsuki:vanilla_crop",
-    "tsuki:hops_crop"
+    "tsuki:hops_crop",
+    "tsuki:sakura_sapling",
+    "tsuki:ume_sapling"
   ]
 }

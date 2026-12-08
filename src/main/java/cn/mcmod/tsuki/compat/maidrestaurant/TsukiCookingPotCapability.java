@@ -2,8 +2,6 @@ package cn.mcmod.tsuki.compat.maidrestaurant;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
-import java.util.concurrent.ConcurrentHashMap;
 
 import com.github.tartaricacid.touhoulittlemaid.entity.passive.EntityMaid;
 import com.mastermarisa.maid_restaurant.api.CookResult;
@@ -26,7 +24,6 @@ import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
@@ -43,7 +40,6 @@ import net.neoforged.neoforge.items.ItemStackHandler;
  */
 public final class TsukiCookingPotCapability implements ICookCapability {
     public static final ResourceLocation ID = ResourceLocation.fromNamespaceAndPath("tsuki", "cooking_pot");
-    private static final Map<Item, Ingredient> CONTAINER_INGREDIENTS = new ConcurrentHashMap<>();
 
     @Override
     public ResourceLocation getID() {
@@ -63,20 +59,24 @@ public final class TsukiCookingPotCapability implements ICookCapability {
     @Override
     public List<Ingredient> getRequiredIngredients(Recipe<?> recipe) {
         List<Ingredient> ingredients = new ArrayList<>(ICookCapability.super.getRequiredIngredients(recipe));
-        ItemStack container = ((CookingPotRecipe) recipe).getContainer();
-        if (!container.isEmpty()) {
-            ingredients.add(CONTAINER_INGREDIENTS.computeIfAbsent(container.getItem(),
-                    item -> Ingredient.of(container.copyWithCount(1))));
+        if (recipe instanceof CookingPotRecipe cookingPot) {
+            ItemStack container = cookingPot.getContainer();
+            if (!container.isEmpty()) {
+                // Keep components in the ingredient: containers may be component-carrying
+                // stacks, and two recipes using the same item with different components
+                // must not share one cached Ingredient.
+                ingredients.add(Ingredient.of(container.copyWithCount(1)));
+            }
         }
         return ingredients;
     }
 
     @Override
     public int getIngredientCount(Recipe<?> recipe, int output, IngredientStack stack, RegistryAccess registries) {
-        ItemStack container = ((CookingPotRecipe) recipe).getContainer();
-        if (!container.isEmpty()) {
-            Ingredient cached = CONTAINER_INGREDIENTS.get(container.getItem());
-            if (cached != null && IngredientUtil.equals(stack.getIngredient(), cached)) {
+        if (recipe instanceof CookingPotRecipe cookingPot) {
+            ItemStack container = cookingPot.getContainer();
+            if (!container.isEmpty()
+                    && IngredientUtil.equals(stack.getIngredient(), Ingredient.of(container.copyWithCount(1)))) {
                 // One serving container is consumed per produced meal. The
                 // recipe's container stack itself describes the container, not
                 // the number of meals produced by one craft.
@@ -108,7 +108,12 @@ public final class TsukiCookingPotCapability implements ICookCapability {
 
     @Override
     public boolean isValidWorkBlock(ServerLevel level, BlockPos pos) {
-        return level.getBlockEntity(pos) instanceof CookingPotBlockEntity pot && pot.isHeated();
+        if (!(level.getBlockEntity(pos) instanceof CookingPotBlockEntity pot)) {
+            return false;
+        }
+        return pot.isHeated()
+                || !pot.getInventory().getStackInSlot(CookingPotBlockEntity.SLOT_OUTPUT).isEmpty()
+                || !pot.getInventory().getStackInSlot(CookingPotBlockEntity.SLOT_MEAL_DISPLAY).isEmpty();
     }
 
     @Override
@@ -117,21 +122,12 @@ public final class TsukiCookingPotCapability implements ICookCapability {
             return CookResult.INTERRUPTED;
         }
 
-        CookingPotRecipe recipe = (CookingPotRecipe) node.getRecipe(LevelRecipeLookup.of(level));
-        if (recipe == null
-                || recipe.getResultItem(level.registryAccess()).isEmpty()
-                || !hasRequiredFluid(pot, recipe)) {
-            return CookResult.INTERRUPTED;
-        }
-
-        int required = node.calculateCount(WorldContext.of(maid, level));
-        if (required <= 0) {
-            return CookResult.DONE;
-        }
-
         IItemHandler maidInv = maid.getAvailableInv(false);
         ItemStackHandler inventory = pot.getInventory();
+        int required = node.calculateCount(WorldContext.of(maid, level));
 
+        // Always collect a finished meal first. A cold pot or a changed fluid
+        // requirement must not leave completed food stuck in the output slot.
         ItemStack output = inventory.getStackInSlot(CookingPotBlockEntity.SLOT_OUTPUT);
         if (!output.isEmpty()) {
             ItemStack moving = output.copy();
@@ -145,10 +141,21 @@ public final class TsukiCookingPotCapability implements ICookCapability {
             maid.swing(InteractionHand.MAIN_HAND);
             if (node.getIngredient().test(output)) {
                 required -= taken;
-                if (required <= 0) {
-                    return CookResult.DONE;
-                }
             }
+        }
+
+        if (required <= 0) {
+            return CookResult.DONE;
+        }
+
+        if (!pot.isHeated()) {
+            return CookResult.INTERRUPTED;
+        }
+
+        if (!(node.getRecipe(LevelRecipeLookup.of(level)) instanceof CookingPotRecipe recipe)
+                || recipe.getResultItem(level.registryAccess()).isEmpty()
+                || !hasRequiredFluid(pot, recipe)) {
+            return CookResult.INTERRUPTED;
         }
 
         ItemStack container = recipe.getContainer();
@@ -165,10 +172,6 @@ public final class TsukiCookingPotCapability implements ICookCapability {
                 return CookResult.INTERRUPTED;
             }
             return CookResult.PROGRESS;
-        }
-
-        if (!pot.isHeated()) {
-            return CookResult.INTERRUPTED;
         }
 
         if (!container.isEmpty() && !ensureContainer(maid, maidInv, inventory, container, required)) {
@@ -261,7 +264,7 @@ public final class TsukiCookingPotCapability implements ICookCapability {
     private static boolean ensureContainer(EntityMaid maid, IItemHandler maidInv, ItemStackHandler inventory,
             ItemStack container, int want) {
         ItemStack slotStack = inventory.getStackInSlot(CookingPotBlockEntity.SLOT_CONTAINER_INPUT);
-        if (!slotStack.isEmpty() && !ItemStack.isSameItem(slotStack, container)) {
+        if (!slotStack.isEmpty() && !ItemStack.isSameItemSameComponents(slotStack, container)) {
             InvUtil.getItemToMaid(maid,
                     inventory.extractItem(CookingPotBlockEntity.SLOT_CONTAINER_INPUT, slotStack.getCount(), false));
             slotStack = ItemStack.EMPTY;

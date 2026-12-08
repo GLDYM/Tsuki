@@ -7,6 +7,7 @@ import cn.mcmod.tsuki.compat.guideme.TsukiGuideCompat;
 import cn.mcmod.tsuki.compat.guideme.TsukiGuideMeCompat;
 import cn.mcmod.tsuki.compat.lithostitched.TsukiLithostitchedCompat;
 import cn.mcmod.tsuki.compat.maidrestaurant.TsukiMaidRestaurantCompat;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 
@@ -25,9 +26,10 @@ public final class TsukiCompatRegistry {
      * Runs during mod construction. Only integrations that have to be registered before common
      * setup belong here.
      */
-    public static void init() {
+    public static void init(IEventBus modEventBus) {
         if (isLoaded("create_central_kitchen", "create")) {
-            runSafely("create_central_kitchen arm points", TsukiCentralKitchenCompat::registerArmPoints);
+            runSafely("create_central_kitchen arm points",
+                    () -> TsukiCentralKitchenCompat.registerArmPoints(modEventBus));
         }
         initGuide();
     }
@@ -59,7 +61,7 @@ public final class TsukiCompatRegistry {
     private static void runSafely(String integration, Runnable action) {
         try {
             action.run();
-        } catch (Throwable throwable) {
+        } catch (Exception | LinkageError throwable) {
             Tsuki.getLogger().error("Failed to initialize {} compatibility; continuing without it", integration,
                     throwable);
         }

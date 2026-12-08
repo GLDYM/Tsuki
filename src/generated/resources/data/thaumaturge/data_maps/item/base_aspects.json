@@ -1,0 +1,7337 @@
+{
+  "replace": false,
+  "values": {
+    "tsuki:alkaline": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:almond": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:andon": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:bamboo_block": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:bamboo_block_sunburnt": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:bamboo_charcoal": [
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "tsuki:bamboo_charcoal_block": [
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:ignis"
+      }
+    ],
+    "tsuki:bamboo_door": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:bamboo_fence": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:bamboo_fence_sunburnt": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:bamboo_lantern": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "tsuki:bamboo_shoot": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:bamboo_sunburnt": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:barley_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:beef_stick": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:beer_bottle": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:beer_bucket": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bento": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bento_box": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:bento_deluxe": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bento_premium": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bento_supreme": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bitters": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:black_pepper": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:black_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:black_tea_leaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:blackcurrant_juice": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:boiled_bonito": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bonito": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bonito_shaving": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:brandy_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:brandy_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:breadcrumbs": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:broom": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:brown_rice": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:brown_rice_cooked": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:brown_rice_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:buckwheat": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:buckwheat_bread": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:buggys_meat": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:bun": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:burger": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:burger_dish": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:burger_raw": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:button_plank_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:button_plank_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:button_plank_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:button_plank_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:cabbage": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:cabbage_roll": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:cabbage_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ceiling_light": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:ceiling_light_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:champagne_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:champagne_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:charcoal_powder": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:chawanmushi": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:cheese": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:cheese_burger": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:chestnut": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:chestnut_burrs": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:chestnut_toasted": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:chicken_nanban": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:chicken_stick": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:chikuwa": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:chikuwa_raw": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:chikuzenni": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:chopping_board": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:cobblestone_lantern": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "tsuki:cocoa_liqueur_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:cocoa_liqueur_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:cola": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:collins_glass": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:cooking_pot": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:croquette": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:croquette_dish": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:cup": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:curry_omurice": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:curry_powder": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:curry_sauce": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:daifuku": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dananko": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dango": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:danmitarashi": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dansansyoku": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dashi": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:deepslate_sakura_diamond_ore": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:diamond_sprinkler": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:distiller": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:doburoku_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:doburoku_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:dorayaki": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dough": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dough_buckwheat": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dough_okinoyaki": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dough_rice": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dried_bonito": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dried_brown_rice": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:dried_rice": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:earl_grey": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:earl_grey_leaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:edodes": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:egg_soft": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:egg_soysauce": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:eggplant": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:eggplant_baked": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:eggplant_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ehoumaki": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fallen_leaves_green": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fallen_leaves_matsutake": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fallen_leaves_mushroom": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fallen_leaves_orange": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fallen_leaves_red": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fallen_leaves_yellow": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_gate_plank_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_gate_plank_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_gate_plank_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_gate_plank_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_plank_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_plank_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_plank_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fence_plank_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:fermenter": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:fish_bake": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fish_bake_salt": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fishcake": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:flour": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:flour_buckwheat": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:flour_rice": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:food_oil_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:fried_brown_rice": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fried_chicken": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fries": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fruit_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fruit_tea_leaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:fruitsalad": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:furofuki_daikon": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:futon": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:gin_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:gin_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:glass_alexander": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_americano": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_aviation": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_beer": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_beer_margarita": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_bellini": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_between_the_sheets": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_black_russian": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_bloody_mary": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_boilermaker": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_brandy": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_cassis_orange": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_cassis_soda": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_champagne": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_cocoa_liqueur": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_cuba_libre": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_cup": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_daiquiri": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_doburoku": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_eggnog": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_flying_grasshopper": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_french_sevenfive": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_gimlet": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_gin": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_gin_fizz": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_gin_tonic": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_godfather": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_godmother": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_grasshopper": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_grog": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_highball": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_hot_buttered_rum": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_hot_toddy": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_john_collins": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_kalimotxo": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_kir": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_kir_royale": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_kitty": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_lemon_margarita": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_liqueur": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_long_island_iced_tea": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_margarita": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_martini": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_matador": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_mimosa": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_mint_julep": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_mojito": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_moscow_mule": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_negroni": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_old_fashioned": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_operator": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_panache": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_paradise": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_pina_colada": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_porchcrawler": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_porto_flip": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_red_eye": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_red_wine": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_rum": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_russian_spring": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_rusty_nail": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_sake": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_saketini": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_salty_dog": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_sangria": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_scorpion": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_screwdriver": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_shandy_gaff": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_shouchu": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_sidecar": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_spritzer": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_stinger": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_tequila": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_tequila_sunrise": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_vodka": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_whiskey": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_whiskey_sour": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:glass_white_wine": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:gold_sprinkler": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:grape": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:grape_green": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:grape_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:grape_splint": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:grape_splint_stand": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:green_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:green_tea_leaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:hamburger": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:haori_black": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:haori_brown": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:haori_cyan": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:haori_green": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:haori_light_blue": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:hop": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:hot_spring_water_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:hydra_ramen": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:hyorogan": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ice_cube": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:imogara": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:imotaki": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:inari_sushi": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:iron_hammer": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:perditio"
+      }
+    ],
+    "tsuki:iron_sand": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:iron_sprinkler": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:kaeshi": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:kakeziku": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:kamaboko": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:katana": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:katana_sheath": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:katsu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:katsu_dish": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:kawara": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:kawara_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:kawara_block_alter": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:kawara_slab": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kawara_slab_alter": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kawara_stairs": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kawara_stairs_alter": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_black": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_brown": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_cyan": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_ene": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_green": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_miko": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_purple": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_sakura": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kimono_white": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:kitunebi": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:knife_fish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:knife_noodle": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:kodachi": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:kouji": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:kusa_daifuku": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:lemon": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:lemon_black_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:lemon_green_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:lemon_juice": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:lighthouse_illumination": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:lime": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:lime_juice": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:liqueur_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:liqueur_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:lumber_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:lumber_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:lumber_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:lumber_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:mabodofu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:maboqiezi": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:machined_bonito": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:machined_fish": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:magatama_blue": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "tsuki:magatama_green": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "tsuki:magatama_orange": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "tsuki:magatama_pink": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "tsuki:magatama_purple": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "tsuki:magatama_red": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "tsuki:magatama_white": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "tsuki:maple_cauldron": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:maple_cookie": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:maple_log": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:maple_sap_log": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:maple_sapling_green": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:maple_sapling_orange": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:maple_sapling_red": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:maple_sapling_yellow": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:maple_spile": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:maple_syrup": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:maple_syrup_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:maple_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:mapleleaves_green": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:mapleleaves_orange": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:mapleleaves_red": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:mapleleaves_yellow": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:mashed_potato": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:matsutake": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:mayo": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:milk_earl_grey": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:milk_fruit_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:milk_green_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:milk_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:minced_meat": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:mint": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:mint_tea": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:mint_tea_leaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:mirin": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:mirin_kasu": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:miso": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:mocha": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:mocha_cookie": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:mochi": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:mochi_sakura": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:mochi_toasted": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:molasses": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:mossy_stone_lantern": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "tsuki:music_disc_miko": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:music_disc_shoegaze": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:mythery_mix": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:mythic_pickaxe": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:nabe_oden": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:nabe_sukiyaki": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:natto": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:nikujaga": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:nimono_fish": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:nimono_pumpkin": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:nimono_radish": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:noodle_soup": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:noppei_jiru": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:noren_blue": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:noren_pink": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:noren_white": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:nuka": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:obon": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:ochazuke": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:oden": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ohagi": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:okinoyaki": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:okinoyaki_final": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:okinoyaki_plus": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:omurice": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onigiri": [
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onigiri_bamboo": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onigiri_fish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onigiri_matsutake": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onigiri_mushroom": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onigiri_seaweed": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onigiri_tempura": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onion": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:onion_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:orange_juice": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:osuimono": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pasta_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pasta_mushroom": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pasta_raw": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pasta_tomato": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pasta_whitesauce": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pepper_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pepper_splint": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:peppercorn_green": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:peppercorn_red": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:pickled_eggplant": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pickled_radish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:plank_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:plank_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:plank_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:plank_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:pork_stick": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pound_cake": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pound_cake_mocha": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pressure_plate_plank_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:pressure_plate_plank_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:pressure_plate_plank_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:pressure_plate_plank_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:pudding": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pudding_maple": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:pudding_mocha": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:radish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:radish_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_beef": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_chicken": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_croquette": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_curry": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_egg": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_friedtofu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_katsu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_large": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_raw": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ramen_tempura": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rapeseeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:raw_taiyaki": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:red_bean": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:red_bean_paste": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:red_lantern": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "tsuki:red_vinegar": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:red_wine_bottle": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:red_wine_bucket": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_bamboo": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 19,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_beef": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_beef_egg": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 11,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_bread": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_cooked": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_curry": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_curry_burger": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_curry_cheese": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_curry_cheese_burger": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_curry_cheese_katsu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_curry_katsu": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_egg": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_fish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_fried": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_matsutake": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_mushroom": [
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_natto": [
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_natto_egg": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_oyako": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_oyako_fish": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 9,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_pork": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_pork_egg": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 11,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_pork_fried": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_redbean": [
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_seeds": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rice_tea_leaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:roast_matsutake": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:rum_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:rum_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:sagegane": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:sake_bottle": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:sake_bucket": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sake_kasu": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sakura_axe": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:sakura_coin": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:sakura_diamond": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:sakura_diamond_block": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:sakura_diamond_ore": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:sakura_diamond_sprinkler": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:sakura_guide": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:sakura_hammer": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:perditio"
+      }
+    ],
+    "tsuki:sakura_hoe": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:sakura_katana": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:sakura_katana_sheath": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:sakura_knife_fish": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sakura_knife_noodle": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sakura_kodachi": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:sakura_log": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:sakura_pickaxe": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:sakura_sapling": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sakura_shovel": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:sakura_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:sakuraleaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:salt": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:samurai_boots_black": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_boots_green": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_boots_red": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_chestplate_black": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_chestplate_green": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_chestplate_red": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_helmet_black": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_helmet_green": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_helmet_red": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_illager_spawn_egg": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:samurai_leggings_black": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_leggings_green": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:samurai_leggings_red": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:sashimi": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:satsumaage": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:shaker": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:sheath": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:shimeji": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:shinai": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:shoji": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:shoji_1": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:shoji_2": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:shoji_3": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:shoji_4": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:shoji_5": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:shouchu_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:shouchu_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:shrimp": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:silk": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:fabrico"
+      }
+    ],
+    "tsuki:slab_bamboo_block": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:slab_bamboo_block_sunburnt": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:slab_plank_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:slab_plank_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:slab_plank_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:slab_plank_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:slab_straw_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:sliced_cabbage": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:smoked_bonito": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_beef": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_chicken": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_croquette": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_curry": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_egg": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_friedtofu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_katsu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_large": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_raw": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_tempura": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soba_zaru": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soda_water": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soldier_boots_black": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soldier_boots_gray": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soldier_chestplate_black": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soldier_chestplate_gray": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soldier_helmet_black": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soldier_helmet_gray": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soldier_leggings_black": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soldier_leggings_gray": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:praemunio"
+      }
+    ],
+    "tsuki:soup_miso": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soup_red_bean": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:soybean": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:soysauce": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:stairs_bamboo_block": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stairs_bamboo_block_sunburnt": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stairs_plank_bamboo": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stairs_plank_maple": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stairs_plank_sakura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stairs_plank_ume": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stairs_straw_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:steel_hammer": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:steel_ingot": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:stone_hammer": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:perditio"
+      }
+    ],
+    "tsuki:stone_lantern": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "tsuki:stone_mortar": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:straw": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:straw_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:straw_hat": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:stripped_maple_log": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stripped_maple_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stripped_sakura_log": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stripped_sakura_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stripped_ume_log": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:stripped_ume_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:suikatsugan": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sunflower_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:surimi": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sushi": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sushi_shrimp": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:sushi_tamago": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tachi": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:mortuus"
+      }
+    ],
+    "tsuki:taiko": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:taiyaki": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:taiyaki_mocha": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tamagoyaki": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tamahagane": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:taro": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:taro_baked": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tatami": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tatami_carpet": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tatami_ns_carpet": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tatami_slab": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:tatami_slab_sunburnt": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:tatami_slab_waxed": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:tatami_stairs": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:tatami_stairs_sunburnt": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:tatami_stairs_waxed": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:tatami_sunburnt": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tatami_tan_carpet": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tatami_tan_ns_carpet": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tatami_waxed": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:tatara": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:teishoku_burger": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:teishoku_fish_cooked": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:teishoku_fish_raw": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:teishoku_fish_salt": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:teishoku_fried": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:teishoku_katsu": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:teishoku_tamagoyaki": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:teishoku_tempura": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:teishoku_yakiniku": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tempura": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tempura_batter": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:tequila_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:tequila_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:tofu": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tofu_fried": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tofu_nanban": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tomato": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tomato_sauce": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:tomato_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_beef": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_block": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_chicken": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_croquette": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_curry": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_egg": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_friedtofu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_katsu": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_large": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_raw": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:udon_tempura": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ume": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ume_log": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:ume_sapling": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:ume_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:umeboshi": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:umeleaves": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:vanilla": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:vanilla_roast": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:vanilla_seeds": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:vanilla_splint": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:vinegar": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:vinegar_rice": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:vodka_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:vodka_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:wall_light": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:wall_light_wood": [
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:herba"
+      }
+    ],
+    "tsuki:whiskey_bottle": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:whiskey_bucket": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "tsuki:white_lantern": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "tsuki:white_pepper": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:white_stew": [
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:white_wine_bottle": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:white_wine_bucket": [
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:windbell": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:wine_bottle": [
+      {
+        "amount": 7,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "tsuki:worcester_sauce": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:yaki_pasta": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:yaki_soba": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:yaki_udon": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 13,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:yakiniku": [
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:yata_no_kagami": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:yeast": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:yukata_blue": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:yukata_lime": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:yukata_magenta": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:yukata_red": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:yukata_yellow": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:zabuton": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:zosui": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:zosui_zuiki": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "tsuki:zuku": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "tsuki:zuku_ingot": [
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:ordo"
+      }
+    ]
+  }
+}

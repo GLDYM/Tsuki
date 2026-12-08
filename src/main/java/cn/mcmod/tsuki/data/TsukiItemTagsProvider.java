@@ -207,18 +207,9 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
         this.tag(TsukiItemTags.DRINK_GLASSES).add(
                 DrinkRegistry.GLASS_CUP.get(),
                 DrinkRegistry.COLLINS_GLASS.get());
+        // Kaleidoscope Tavern spirits are recognised dynamically by TavernShakerCompat
+        // (BottleBlockItem + brew level), so no hard-coded item list is needed here.
         var shakerTag = this.tag(TsukiItemTags.SHAKER_OUTPUT_COUNT);
-        shakerTag
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:wine"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:vodka"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:brandy"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:sakura_wine"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:plum_wine"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:whiskey"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:ice_wine"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:honey_wine"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:rum"))
-                .addOptional(ResourceLocation.parse("kaleidoscope_tavern:sweet_berry_wine"));
         shakerTag.add(FoodRegistry.FOODSET.get(TsukiFoodSet.SODA_WATER).get(),
                 FoodRegistry.FOODSET.get(TsukiFoodSet.BLACKCURRANT_JUICE).get(),
                 FoodRegistry.FOODSET.get(TsukiFoodSet.ORANGE_JUICE).get(),
@@ -706,17 +697,13 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
         this.tag(TsukiItemTags.CROPS_CUCUMBER)
                 .addOptional(ResourceLocation.parse("youkaishomecoming:cucumber"));
         this.tag(TsukiItemTags.CROPS_SOYBEAN)
-                .addOptional(ResourceLocation.parse("youkaishomecoming:soybean"));
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:soybean"));
         this.tag(TsukiItemTags.CROPS_REDBEAN)
                 .addOptional(ResourceLocation.parse("youkaishomecoming:redbean"));
         this.tag(TsukiItemTags.CROPS_GRAPE)
-                .addOptional(ResourceLocation.parse("youkaishomecoming:red_grape"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:black_grape"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:white_grape"));
+                .addOptionalTag(ResourceLocation.parse("c:fruits/grape"));
         this.tag(TsukiItemTags.FRUITS)
-                .addOptional(ResourceLocation.parse("youkaishomecoming:red_grape"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:black_grape"))
-                .addOptional(ResourceLocation.parse("youkaishomecoming:white_grape"));
+                .addOptionalTag(ResourceLocation.parse("c:fruits/grape"));
 
         this.tag(TsukiItemTags.RAW_FISHES)
                 .addOptionalTag(ResourceLocation.parse("youkaishomecoming:raw_tuna"))
@@ -738,6 +725,7 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
 
     private void registerFishingCompatTags() {
         this.tag(TsukiItemTags.RAW_FISHES)
+                .addOptionalTag(ResourceLocation.parse("crabbersdelight:raw_seafood"))
                 .addOptionalTag(ResourceLocation.parse("tide:fish"))
                 .addOptional(ResourceLocation.parse("aquaculture:atlantic_cod"))
                 .addOptional(ResourceLocation.parse("aquaculture:blackfish"))

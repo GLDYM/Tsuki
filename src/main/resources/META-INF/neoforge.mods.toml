@@ -99,7 +99,7 @@ config="tsuki.mixins.json"
     ordering="AFTER"
     side="BOTH"
 [[dependencies.tsuki]]
-    modId="every_compat"
+    modId="everycomp"
     type = "optional"
     versionRange="[0,)"
     ordering="AFTER"

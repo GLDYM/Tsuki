@@ -10,6 +10,10 @@
     "tsuki:rapeseed_crop",
     "tsuki:grape_vine",
     "tsuki:grape_leaves",
-    "tsuki:hops_crop"
+    "tsuki:hops_crop",
+    "tsuki:maple_sapling_red",
+    "tsuki:maple_sapling_green",
+    "tsuki:maple_sapling_yellow",
+    "tsuki:maple_sapling_orange"
   ]
 }

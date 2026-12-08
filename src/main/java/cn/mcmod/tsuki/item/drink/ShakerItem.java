@@ -262,6 +262,10 @@ public class ShakerItem extends BlockItem implements GeoItem {
         return output.isEmpty();
     }
 
+    private static int outputCount(int baseDrinkCount) {
+        return Math.max(1, baseDrinkCount);
+    }
+
     private ValidationResult validateShakeInputs(ItemStack shakerStack, Player player) {
         ItemStackHandler inventory = ShakerDataHelper.createInventory();
         ShakerDataHelper.load(shakerStack, inventory, player.registryAccess());
@@ -277,6 +281,12 @@ public class ShakerItem extends BlockItem implements GeoItem {
                             Component.translatable("message.kaleidoscope_tavern.shaker.brew_level_too_low"));
                 }
             }
+        }
+        if (ModList.get().isLoaded("kaleidoscope_tavern")
+                && TavernShakerCompat.findMatching(player.level(), new RecipeWrapper(inventory)).isPresent()) {
+            // Tavern's own shaker recipes may be all base drinks (or even all
+            // potion ingredients); do not apply Tsuki's native mix rules to them.
+            return new ValidationResult(true, Component.empty());
         }
         if (countBaseDrinkInputs(inventory) <= 0) {
             return new ValidationResult(false, Component.translatable("item.tsuki.shaker.no_alcohol"));
@@ -323,9 +333,12 @@ public class ShakerItem extends BlockItem implements GeoItem {
     }
 
     private boolean isBaseDrinkInput(ItemStack stack) {
+        boolean tavernLoaded = ModList.get().isLoaded("kaleidoscope_tavern");
+        if (tavernLoaded && TavernShakerCompat.isBaseDrink(stack)) {
+            return true;
+        }
         return stack.is(TsukiItemTags.SHAKER_OUTPUT_COUNT)
-                && (!ModList.get().isLoaded("kaleidoscope_tavern")
-                        || TavernShakerCompat.isValidShakerIngredient(stack));
+                && (!tavernLoaded || TavernShakerCompat.isValidShakerIngredient(stack));
     }
 
     private void triggerShakeStart(Player player, ItemStack stack, ServerLevel level) {
@@ -364,28 +377,33 @@ public class ShakerItem extends BlockItem implements GeoItem {
         }
 
         RecipeWrapper recipeWrapper = new RecipeWrapper(inventory);
+        boolean tavernMatch = ModList.get().isLoaded("kaleidoscope_tavern")
+                && TavernShakerCompat.findMatching(level, recipeWrapper).isPresent();
         int baseDrinkCount = countBaseDrinkInputs(inventory);
-        int baseDrinkKinds = countDistinctBaseDrinkInputs(inventory);
-        boolean hasFlavorIngredient = hasFlavorIngredient(inventory);
-        if (baseDrinkCount <= 0) {
-            player.displayClientMessage(Component.translatable("item.tsuki.shaker.no_alcohol"), true);
-            ShakerDataHelper.save(stack, inventory, 0, "", false, player.registryAccess());
-            return true;
-        }
-        if (!hasFlavorIngredient && baseDrinkKinds <= 1) {
-            player.displayClientMessage(Component.translatable("item.tsuki.shaker.not_enough_ingredients"), true);
-            ShakerDataHelper.save(stack, inventory, 0, "", false, player.registryAccess());
-            return true;
+        if (!tavernMatch) {
+            int baseDrinkKinds = countDistinctBaseDrinkInputs(inventory);
+            boolean hasFlavorIngredient = hasFlavorIngredient(inventory);
+            if (baseDrinkCount <= 0) {
+                player.displayClientMessage(Component.translatable("item.tsuki.shaker.no_alcohol"), true);
+                ShakerDataHelper.save(stack, inventory, 0, "", false, player.registryAccess());
+                return true;
+            }
+            if (!hasFlavorIngredient && baseDrinkKinds <= 1) {
+                player.displayClientMessage(Component.translatable("item.tsuki.shaker.not_enough_ingredients"), true);
+                ShakerDataHelper.save(stack, inventory, 0, "", false, player.registryAccess());
+                return true;
+            }
         }
 
+        int outputCount = outputCount(baseDrinkCount);
         int shakeProgress = ShakerDataHelper.loadShakeProgress(stack);
-        LockedTarget lockedTarget = resolveLockedTarget(level, recipeWrapper, inventory, stack, baseDrinkCount);
+        LockedTarget lockedTarget = resolveLockedTarget(level, recipeWrapper, inventory, stack, outputCount);
         boolean completed = false;
         if (lockedTarget.recipe().isPresent()) {
             SelectedRecipe selected = lockedTarget.recipe().get();
             shakeProgress++;
             if (shakeProgress >= selected.recipe().getShakeCount()) {
-                craftRecipe(inventory, selected.recipe(), baseDrinkCount, level);
+                craftRecipe(inventory, selected.recipe(), outputCount, level);
                 shakeProgress = 0;
                 lockedTarget = LockedTarget.none();
                 completed = true;
@@ -395,7 +413,7 @@ public class ShakerItem extends BlockItem implements GeoItem {
         } else if (lockedTarget.mysteryFallback()) {
             shakeProgress++;
             if (shakeProgress >= 12) {
-                craftMysteryMix(inventory, baseDrinkCount);
+                craftMysteryMix(inventory, outputCount);
                 shakeProgress = 0;
                 lockedTarget = LockedTarget.none();
                 completed = true;
@@ -423,7 +441,7 @@ public class ShakerItem extends BlockItem implements GeoItem {
             if (slots == null || !canOutput(inventory, recipe.getResultItem(level.registryAccess()))) {
                 continue;
             }
-            SelectedRecipe candidate = new SelectedRecipe(holder.id().toString(), recipe, slots);
+            SelectedRecipe candidate = new SelectedRecipe(holder.id().toString(), recipe, slots, false);
             if (best == null || candidate.ingredientCount() > best.ingredientCount()) {
                 best = candidate;
             }
@@ -434,7 +452,7 @@ public class ShakerItem extends BlockItem implements GeoItem {
             if (tavernMatch.isPresent() && canOutput(inventory, tavernMatch.get().recipe()
                     .getResultItem(level.registryAccess()))) {
                 TavernShakerCompat.Match match = tavernMatch.get();
-                SelectedRecipe candidate = new SelectedRecipe(match.recipeId(), match.recipe(), match.matchedSlots());
+                SelectedRecipe candidate = new SelectedRecipe(match.recipeId(), match.recipe(), match.matchedSlots(), true);
                 if (best == null || candidate.ingredientCount() > best.ingredientCount()) {
                     best = candidate;
                 }
@@ -444,7 +462,7 @@ public class ShakerItem extends BlockItem implements GeoItem {
     }
 
     private LockedTarget resolveLockedTarget(Level level, RecipeWrapper recipeWrapper, ItemStackHandler inventory,
-            ItemStack shakerStack, int baseDrinkCount) {
+            ItemStack shakerStack, int outputCount) {
         String lockedRecipeId = ShakerDataHelper.loadLockedRecipe(shakerStack);
         boolean mysteryFallback = ShakerDataHelper.loadMysteryFallback(shakerStack);
 
@@ -452,12 +470,12 @@ public class ShakerItem extends BlockItem implements GeoItem {
             Optional<SelectedRecipe> lockedRecipe = selectRecipe(level, recipeWrapper, inventory)
                     .filter(selected -> lockedRecipeId.equals(selected.recipeId()));
             if (lockedRecipe.isPresent() && canOutput(inventory,
-                    lockedRecipe.get().recipe().getResultItem(level.registryAccess()).copyWithCount(baseDrinkCount))) {
+                    lockedRecipe.get().recipe().getResultItem(level.registryAccess()).copyWithCount(outputCount))) {
                 return LockedTarget.recipe(lockedRecipe.get());
             }
         }
 
-        if (mysteryFallback && canOutput(inventory, new ItemStack(DrinkRegistry.MYTHERY_MIX.get(), baseDrinkCount))) {
+        if (mysteryFallback && canOutput(inventory, new ItemStack(DrinkRegistry.MYTHERY_MIX.get(), outputCount))) {
             return LockedTarget.mystery();
         }
 
@@ -467,14 +485,14 @@ public class ShakerItem extends BlockItem implements GeoItem {
             return LockedTarget.recipe(selected);
         }
 
-        if (canOutput(inventory, new ItemStack(DrinkRegistry.MYTHERY_MIX.get(), baseDrinkCount))) {
+        if (canOutput(inventory, new ItemStack(DrinkRegistry.MYTHERY_MIX.get(), outputCount))) {
             return LockedTarget.mystery();
         }
         return LockedTarget.none();
     }
 
-    private void craftRecipe(ItemStackHandler inventory, ShakerRecipe recipe, int baseDrinkCount, Level level) {
-        ItemStack result = recipe.getResultItem(level.registryAccess()).copyWithCount(baseDrinkCount);
+    private void craftRecipe(ItemStackHandler inventory, ShakerRecipe recipe, int outputCount, Level level) {
+        ItemStack result = recipe.getResultItem(level.registryAccess()).copyWithCount(outputCount);
         ItemStack output = inventory.getStackInSlot(ShakerDataHelper.SLOT_OUTPUT);
         if (output.isEmpty()) {
             inventory.setStackInSlot(ShakerDataHelper.SLOT_OUTPUT, result);
@@ -488,8 +506,8 @@ public class ShakerItem extends BlockItem implements GeoItem {
         }
     }
 
-    private void craftMysteryMix(ItemStackHandler inventory, int baseDrinkCount) {
-        ItemStack result = new ItemStack(DrinkRegistry.MYTHERY_MIX.get(), baseDrinkCount);
+    private void craftMysteryMix(ItemStackHandler inventory, int outputCount) {
+        ItemStack result = new ItemStack(DrinkRegistry.MYTHERY_MIX.get(), outputCount);
         ItemStack output = inventory.getStackInSlot(ShakerDataHelper.SLOT_OUTPUT);
         if (output.isEmpty()) {
             inventory.setStackInSlot(ShakerDataHelper.SLOT_OUTPUT, result);
@@ -547,7 +565,7 @@ public class ShakerItem extends BlockItem implements GeoItem {
         }
     }
 
-    private record SelectedRecipe(String recipeId, ShakerRecipe recipe, int[] matchedSlots) {
+    private record SelectedRecipe(String recipeId, ShakerRecipe recipe, int[] matchedSlots, boolean tavern) {
         private int ingredientCount() {
             return matchedSlots.length;
         }

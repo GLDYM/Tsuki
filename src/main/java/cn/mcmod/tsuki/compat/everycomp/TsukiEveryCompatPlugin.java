@@ -54,6 +54,27 @@ public final class TsukiEveryCompatPlugin implements EveryCompatPlugin {
         registerLeaves("maple_yellow", "mapleleaves_yellow", "maple_sapling_yellow", "maple");
         registerLeaves("maple_orange", "mapleleaves_orange", "maple_sapling_orange", "maple");
         registerLeaves("ume", "umeleaves", "ume_sapling", "ume");
+
+        registerBamboo();
+    }
+
+    /**
+     * Tsuki has a full bamboo plank family but no "log" named like the other woods.
+     * Registering {@code tsuki:bamboo} with {@code bamboo_block} as its log lets Every
+     * Compat modules use the bamboo planks/fence/stairs family as well.
+     */
+    private static void registerBamboo() {
+        var finder = WoodTypeRegistry.INSTANCE.addSimpleFinder(MOD_ID, "bamboo")
+                .planks(id("plank_bamboo"))
+                .log(id("bamboo_block"))
+                .bambooLike(true)
+                .childBlock(STAIRS, id("stairs_plank_bamboo"))
+                .childBlock(SLAB, id("slab_plank_bamboo"))
+                .childBlock(FENCE, id("fence_plank_bamboo"))
+                .childBlock(FENCE_GATE, id("fence_gate_plank_bamboo"))
+                .childBlock(PRESSURE_PLATE, id("pressure_plate_plank_bamboo"))
+                .childBlock(BUTTON, id("button_plank_bamboo"));
+        finder.build();
     }
 
     private static void registerWood(String wood, String planks, String log, String strippedLog,

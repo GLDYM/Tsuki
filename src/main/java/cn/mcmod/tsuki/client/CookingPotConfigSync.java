@@ -3,8 +3,8 @@ package cn.mcmod.tsuki.client;
 import cn.mcmod.tsuki.Tsuki;
 import cn.mcmod.tsuki.config.TsukiClientConfig;
 import cn.mcmod.tsuki.network.payload.CookingPotStackingPayload;
+import java.util.UUID;
 import net.minecraft.client.Minecraft;
-import net.minecraft.world.entity.player.Player;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -19,7 +19,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 @EventBusSubscriber(modid = Tsuki.MODID, value = Dist.CLIENT)
 public final class CookingPotConfigSync {
     private static Boolean lastSentValue;
-    private static Player lastPlayer;
+    private static UUID lastPlayerId;
 
     private CookingPotConfigSync() {
     }
@@ -29,14 +29,15 @@ public final class CookingPotConfigSync {
         Minecraft minecraft = Minecraft.getInstance();
         if (minecraft.getConnection() == null || minecraft.player == null) {
             lastSentValue = null;
-            lastPlayer = null;
+            lastPlayerId = null;
             return;
         }
-        if (minecraft.player != lastPlayer) {
+        UUID playerId = minecraft.player.getUUID();
+        if (!playerId.equals(lastPlayerId)) {
             // A new LocalPlayer is created on respawn / dimension change. The
             // server-side persistent flag is not copied by vanilla, so resend.
             lastSentValue = null;
-            lastPlayer = minecraft.player;
+            lastPlayerId = playerId;
         }
 
         boolean allowStacking = TsukiClientConfig.ALLOW_COOKING_POT_INPUT_STACKING.get();

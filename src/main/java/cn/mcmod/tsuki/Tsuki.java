@@ -93,7 +93,7 @@ public class Tsuki {
         ItemDataComponentRegistry.DATA_COMPONENTS.register(modEventBus);
         LootModifierRegistry.LOOT_MODIFIER_SERIALIZERS.register(modEventBus);
 
-        TsukiCompatRegistry.init();
+        TsukiCompatRegistry.init(modEventBus);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, TsukiCommonConfig.SPEC);
         modContainer.registerConfig(ModConfig.Type.CLIENT, TsukiClientConfig.SPEC);

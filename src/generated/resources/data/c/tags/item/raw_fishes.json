@@ -19,6 +19,10 @@
       "required": false
     },
     {
+      "id": "#crabbersdelight:raw_seafood",
+      "required": false
+    },
+    {
       "id": "#tide:fish",
       "required": false
     },

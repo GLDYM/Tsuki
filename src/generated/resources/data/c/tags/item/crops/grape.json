@@ -2,15 +2,7 @@
   "values": [
     "tsuki:grape",
     {
-      "id": "youkaishomecoming:red_grape",
-      "required": false
-    },
-    {
-      "id": "youkaishomecoming:black_grape",
-      "required": false
-    },
-    {
-      "id": "youkaishomecoming:white_grape",
+      "id": "#c:fruits/grape",
       "required": false
     }
   ]

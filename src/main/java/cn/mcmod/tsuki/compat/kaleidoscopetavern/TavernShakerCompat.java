@@ -31,8 +31,7 @@ import net.neoforged.neoforge.items.wrapper.RecipeWrapper;
  */
 public final class TavernShakerCompat {
     public static final String MOD_ID = "kaleidoscope_tavern";
-    private static final ResourceLocation COMPAT_ID_PREFIX = ResourceLocation.fromNamespaceAndPath(MOD_ID,
-            "shaker/compat");
+    private static final String COMPAT_ID_PREFIX = "shaker_compat/";
     private static final Map<Level, Cache> CACHES = new WeakHashMap<>();
 
     private TavernShakerCompat() {
@@ -99,6 +98,18 @@ public final class TavernShakerCompat {
         return true;
     }
 
+    /**
+     * Returns whether the stack is a Tavern spirit that Tsuki's shaker may use as a base
+     * drink. This mirrors Tavern's own shaker gate (brew level) and also covers spirits
+     * added by future Tavern versions without maintaining an item list here.
+     */
+    public static boolean isBaseDrink(ItemStack stack) {
+        if (stack.isEmpty() || !ModList.get().isLoaded(MOD_ID)) {
+            return false;
+        }
+        return stack.getItem() instanceof BottleBlockItem && BottleBlockItem.isValidForShaker(stack);
+    }
+
     /** All bridged recipes, for JEI/EMI display. */
     public static List<ShakerRecipe> getAllForJei(Level level) {
         if (level == null || !ModList.get().isLoaded(MOD_ID) || ModRecipes.SHAKER_RECIPE == null) {
@@ -147,13 +158,8 @@ public final class TavernShakerCompat {
     }
 
     private static ResourceLocation compatId(ResourceLocation sourceId) {
-        String path = sourceId.getPath();
-        String prefix = COMPAT_ID_PREFIX.getPath() + "/";
-        if (path.startsWith(prefix)) {
-            path = path.substring(prefix.length());
-        }
-        return ResourceLocation.fromNamespaceAndPath(COMPAT_ID_PREFIX.getNamespace(),
-                COMPAT_ID_PREFIX.getPath() + "/" + path);
+        return ResourceLocation.fromNamespaceAndPath(sourceId.getNamespace(),
+                COMPAT_ID_PREFIX + sourceId.getPath());
     }
 
     private static int[] findMatchingSlots(List<Ingredient> ingredients, RecipeWrapper wrapper) {
@@ -163,7 +169,7 @@ public final class TavernShakerCompat {
                 slots.add(slot);
             }
         }
-        if (slots.size() != ingredients.size()) {
+        if (slots.size() < ingredients.size()) {
             return null;
         }
 

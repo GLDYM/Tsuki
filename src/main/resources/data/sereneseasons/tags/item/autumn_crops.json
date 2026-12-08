@@ -8,6 +8,10 @@
     "tsuki:soybean",
     "tsuki:rapeseeds",
     "tsuki:grape_seeds",
-    "tsuki:hop"
+    "tsuki:hop",
+    "tsuki:maple_sapling_red",
+    "tsuki:maple_sapling_green",
+    "tsuki:maple_sapling_yellow",
+    "tsuki:maple_sapling_orange"
   ]
 }

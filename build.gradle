@@ -163,7 +163,8 @@ dependencies {
     // Kaleidoscope Tavern
     compileOnly "maven.modrinth:kaleidoscopetavern:${kaleidoscope_tavern_version}"
     // Every Compat + Moonlight
-    compileOnly "maven.modrinth:every-compat:${everycompat_version}"
+    // Curse Maven is used here because Modrinth Maven serves the Fabric artifact for this version.
+    compileOnly "curse.maven:every-compat-628539:9818953"
     compileOnly "maven.modrinth:moonlight:${moonlight_version}"
     // Create: Central Kitchen
     compileOnly "maven.modrinth:create-central-kitchen:${create_central_kitchen_version}"

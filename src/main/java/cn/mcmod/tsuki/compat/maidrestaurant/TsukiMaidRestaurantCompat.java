@@ -1,20 +1,30 @@
 package cn.mcmod.tsuki.compat.maidrestaurant;
 
+import java.util.function.Supplier;
+
+import com.mastermarisa.maid_restaurant.api.ICookCapability;
 import com.mastermarisa.maid_restaurant.core.cook.CookCapabilityRegistry;
 
-import net.neoforged.fml.ModList;
+import cn.mcmod.tsuki.Tsuki;
 
 public final class TsukiMaidRestaurantCompat {
-    private static final String MOD_ID = "maid_restaurant";
-
     private TsukiMaidRestaurantCompat() {
     }
 
-    public static boolean isLoaded() {
-        return ModList.get().isLoaded(MOD_ID) && ModList.get().isLoaded("touhou_little_maid");
+    public static void register() {
+        register("cooking_pot", TsukiCookingPotCapability::new);
+        register("chopping_board", TsukiChoppingBoardCapability::new);
+        register("shaker", TsukiShakerCapability::new);
+        register("fermenter", TsukiFermenterCapability::new);
+        register("distiller", TsukiDistillerCapability::new);
+        register("stone_mortar", TsukiStoneMortarCapability::new);
     }
 
-    public static void register() {
-        CookCapabilityRegistry.register(new TsukiCookingPotCapability());
+    private static void register(String name, Supplier<ICookCapability> supplier) {
+        try {
+            CookCapabilityRegistry.register(supplier.get());
+        } catch (Exception | LinkageError throwable) {
+            Tsuki.getLogger().error("Failed to register Maid Restaurant capability {}", name, throwable);
+        }
     }
 }
