@@ -249,28 +249,70 @@ abstract class AbstractTsukiSlotMachineCapability<T extends BlockEntity> impleme
 
         int slot = inputStart;
         for (int i = 0; i < ingredients.size(); i++) {
-            List<ItemStack> extracted = InvUtil.extractFull(maidInventory, wanted[i], ingredients.get(i), false);
-            if (extracted.isEmpty()) {
+            ItemStack placed = extractWanted(maid, maidInventory, ingredients.get(i), wanted[i]);
+            if (placed.isEmpty()) {
                 return false;
-            }
-            ItemStack first = extracted.getFirst();
-            if (first.getCount() < wanted[i]) {
-                // extractFull should provide enough, but never duplicate items if it did not.
-                for (ItemStack stack : extracted) {
-                    InvUtil.getItemToMaid(maid, stack);
-                }
-                return false;
-            }
-            ItemStack placed = first.copyWithCount(wanted[i]);
-            if (first.getCount() > wanted[i]) {
-                InvUtil.getItemToMaid(maid, first.copyWithCount(first.getCount() - wanted[i]));
-            }
-            for (int extra = 1; extra < extracted.size(); extra++) {
-                InvUtil.getItemToMaid(maid, extracted.get(extra));
             }
             inventory.setStackInSlot(slot++, placed);
         }
         return true;
+    }
+
+    /**
+     * Extracts exactly {@code wanted} items for one ingredient. {@link InvUtil#extractFull} may
+     * return several stacks when the maid carries the ingredient in more than one slot; merge
+     * identical stacks before deciding that the request failed.
+     */
+    private static ItemStack extractWanted(EntityMaid maid, IItemHandler maidInventory, Ingredient ingredient,
+            int wanted) {
+        List<ItemStack> extracted = InvUtil.extractFull(maidInventory, wanted, ingredient, false);
+        if (extracted.isEmpty()) {
+            return ItemStack.EMPTY;
+        }
+
+        // A tag ingredient may be satisfied by different items. Pick the group with enough
+        // items for the single machine input slot instead of blindly merging the first stack.
+        ItemStack chosen = ItemStack.EMPTY;
+        int chosenTotal = 0;
+        for (ItemStack candidate : extracted) {
+            int total = 0;
+            for (ItemStack other : extracted) {
+                if (ItemStack.isSameItemSameComponents(candidate, other)) {
+                    total += other.getCount();
+                }
+            }
+            if (total > chosenTotal) {
+                chosen = candidate;
+                chosenTotal = total;
+            }
+        }
+
+        if (chosenTotal < wanted) {
+            for (ItemStack stack : extracted) {
+                InvUtil.getItemToMaid(maid, stack);
+            }
+            return ItemStack.EMPTY;
+        }
+
+        ItemStack placed = chosen.copyWithCount(Math.min(wanted, chosen.getCount()));
+        for (ItemStack stack : extracted) {
+            if (stack == chosen) {
+                continue;
+            }
+            if (ItemStack.isSameItemSameComponents(chosen, stack) && placed.getCount() < wanted) {
+                int take = Math.min(wanted - placed.getCount(), stack.getCount());
+                placed.grow(take);
+                if (stack.getCount() > take) {
+                    InvUtil.getItemToMaid(maid, stack.copyWithCount(stack.getCount() - take));
+                }
+            } else {
+                InvUtil.getItemToMaid(maid, stack);
+            }
+        }
+        if (chosen.getCount() > placed.getCount()) {
+            InvUtil.getItemToMaid(maid, chosen.copyWithCount(chosen.getCount() - placed.getCount()));
+        }
+        return placed;
     }
 
     @Override

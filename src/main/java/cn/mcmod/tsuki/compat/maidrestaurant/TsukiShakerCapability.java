@@ -59,7 +59,7 @@ public final class TsukiShakerCapability implements ICookCapability {
     @Override
     public BlockPos searchWorkBlock(ServerLevel level, com.mastermarisa.maid_restaurant.data.zone.AbstractZone zone,
             EntityMaid maid) {
-        return maid.blockPosition().above();
+        return findShakerStack(maid).isEmpty() ? null : maid.blockPosition().above();
     }
 
     @Override
@@ -81,7 +81,7 @@ public final class TsukiShakerCapability implements ICookCapability {
         if (!output.isEmpty()) {
             InvUtil.getItemToMaid(maid, output.copy());
             inventory.setStackInSlot(ShakerDataHelper.SLOT_OUTPUT, ItemStack.EMPTY);
-            ShakerDataHelper.save(shakerStack, inventory, 0, level.registryAccess());
+            ShakerDataHelper.save(shakerStack, inventory, 0, "", false, level.registryAccess());
             maid.swing(InteractionHand.MAIN_HAND);
             return node.isFinished(WorldContext.of(maid, level)) ? CookResult.DONE : CookResult.PROGRESS;
         }
@@ -98,6 +98,17 @@ public final class TsukiShakerCapability implements ICookCapability {
             return CookResult.INTERRUPTED;
         }
 
+        String recipeId = recipe.getId() == null ? "" : recipe.getId().toString();
+        String lockedRecipeId = ShakerDataHelper.loadLockedRecipe(shakerStack);
+        int shakeProgress = recipeId.equals(lockedRecipeId) ? ShakerDataHelper.loadShakeProgress(shakerStack) : 0;
+        shakeProgress++;
+
+        if (shakeProgress < recipe.getShakeCount()) {
+            ShakerDataHelper.save(shakerStack, inventory, shakeProgress, recipeId, false, level.registryAccess());
+            maid.swing(InteractionHand.MAIN_HAND);
+            return CookResult.PROGRESS;
+        }
+
         ItemStack result = recipe.getResultItem(level.registryAccess()).copy();
         if (result.isEmpty()) {
             return CookResult.INTERRUPTED;
@@ -107,9 +118,18 @@ public final class TsukiShakerCapability implements ICookCapability {
                 + ShakerDataHelper.SLOT_INPUT_COUNT; slot++) {
             inventory.setStackInSlot(slot, ItemStack.EMPTY);
         }
-        ShakerDataHelper.save(shakerStack, inventory, 0, level.registryAccess());
+        ShakerDataHelper.save(shakerStack, inventory, 0, "", false, level.registryAccess());
         maid.swing(InteractionHand.MAIN_HAND);
         return node.isFinished(WorldContext.of(maid, level)) ? CookResult.DONE : CookResult.PROGRESS;
+    }
+
+    private static ItemStack findShakerStack(EntityMaid maid) {
+        if (maid.getMainHandItem().is(DrinkRegistry.SHAKER.get())) {
+            return maid.getMainHandItem();
+        }
+        IItemHandler maidInv = maid.getAvailableInv(false);
+        int slot = InvUtil.findSlot(maidInv, Ingredient.of(DrinkRegistry.SHAKER.get()));
+        return slot < 0 ? ItemStack.EMPTY : maidInv.getStackInSlot(slot);
     }
 
     private static ItemStack findShaker(EntityMaid maid) {
@@ -189,11 +209,6 @@ public final class TsukiShakerCapability implements ICookCapability {
             inventory.setStackInSlot(slot++, stack);
         }
         return true;
-    }
-
-    @Override
-    public int getIngredientCount(Recipe<?> recipe, int output, IngredientStack stack, RegistryAccess registries) {
-        return ICookCapability.super.getIngredientCount(recipe, output, stack, registries);
     }
 
     @Override

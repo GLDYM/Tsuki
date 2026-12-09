@@ -157,7 +157,6 @@ public class TsukiItemTags {
     public static final TagKey<Item> FOODS_DOUGH = TagUtil.forgeItemTag("foods/dough");
     public static final TagKey<Item> FOODS_EGGS = TagUtil.forgeItemTag("foods/eggs");
     public static final TagKey<Item> YOUKAI_COOKED_RICE = TagUtil.modItemTag("youkaishomecoming", "cuisine/cooked_rice");
-    public static final TagKey<Item> YOUKAI_TOFU = TagUtil.modItemTag("youkaishomecoming", "tofu");
     public static final TagKey<Item> YOUKAI_NATTOU = TagUtil.modItemTag("youkaishomecoming", "nattou");
 
     // public static final TagKey<Item> PASTA = TagUtil.forgeItemTag("pasta");

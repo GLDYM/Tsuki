@@ -46,6 +46,13 @@ public final class TavernShakerCompat {
     private record Cache(RecipeManager manager, List<Candidate> candidates) {
     }
 
+    /** Drops every cached Tavern recipe list. Called on recipe/reload updates. */
+    public static void clearCache() {
+        synchronized (CACHES) {
+            CACHES.clear();
+        }
+    }
+
     public static Optional<Match> findMatching(Level level, RecipeWrapper wrapper) {
         if (level == null || !ModList.get().isLoaded(MOD_ID) || ModRecipes.SHAKER_RECIPE == null) {
             return Optional.empty();

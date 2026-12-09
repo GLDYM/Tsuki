@@ -15,6 +15,8 @@
   - Re-implemented through `aiStep`, `touch` and `updatePlayerPose` hooks
   - Fixes conflicts with other mods that redirect the same method
 - Fire Blade now ignites the target for 30 seconds instead of 10 minutes
+- Seed drops from grass and ferns are now much rarer
+  - Grass drops fell from 62.5% to 15%, fern drops from 62.5% to 25%
 - Exhausted maple sap logs now revert to normal maple logs on a random tick
   - Sap logs that can still be tapped stay carved
 - Magatama and Yata No Kagami equipment checks now use a per-player, per-tick cache
@@ -32,6 +34,8 @@
 - Futon daytime acceleration no longer scans every player in the level each tick
   - Sleepers are tracked in a set and cleaned up on logout/dimension change
 - Curios integration resolves the mod-loaded state once instead of on every equipment check
+- Crop splints no longer request random ticks, since they never handled them
+- The Mythic Pickaxe no longer rewrites its custom data on every experience gain once it has been initialised
 
 ## Bug Fix
 
@@ -49,6 +53,16 @@
 - Fixed Chopping Board cutting particles using `Math.random()` instead of the level's random source
 - Fixed Maid Restaurant using one cached container ingredient for every item with the same container item, ignoring item components
 - Maid Restaurant now collects finished output before checking heat/fluid, so a cold or fluid-mismatched machine does not strand meals
+- Fixed component-carrying meals and machine outputs being merged with stacks that only shared the same item
+  - Applies to the Cooking Pot, Stone Mortar, Distiller and Fermenter
+- Fixed the Nabe and Teishoku being eaten on the client as well as on the server
+- Fixed pepper and vanilla crop splints being broken on the client when their support block changed
+- Fixed crops replacing dirt with farmland on the client
+- Fixed the broom throwing when used without a player, such as from a dispenser
+- Fixed experience splitting using `Math.random()` instead of the level's random source
+- Fixed Kaleidoscope Tavern shaker recipes remaining stale after a client recipe reload
+- Fixed `c:foods/dough` forming a tag cycle with Kaleidoscope Cookery's `c:dough` tag
+- Fixed Maid Restaurant failing to feed a machine when an ingredient was split across several inventory slots
 
 ## Compat
 
@@ -56,6 +70,10 @@
   - Tsuki's shaker can now use Kaleidoscope Tavern's shaker (mixology) recipes
   - Tavern recipes allow extra shaker inputs and bypass Tsuki's native base/flavour rules when a Tavern recipe matches
   - Kaleidoscope Tavern spirits are recognised as base drinks dynamically through their bottle type and brew level, so new Tavern spirits work without a hard-coded list
+  - Bridged Tavern shaker recipes are listed in JEI and EMI under their Tavern recipe ids
+  - Tavern bottles below Tavern's shaker brew level are rejected by Tsuki's shaker, matching Tavern's own shaker
+  - Tavern drinks require their Tavern container when poured onto a drink display
+  - Tavern shaker recipes are refreshed when the client receives updated recipes
 - Every Compat (Wood Good)
   - Sakura, maple, ume and bamboo are registered as Every Compat wood types
   - Existing Tsuki stairs, slabs, fences, gates, pressure plates and buttons are mapped to their wood type
@@ -64,6 +82,7 @@
   - Tsuki's common ingredients are exposed through `cookingforblockheads:ingredients`
 - Create: Central Kitchen
   - Create packagers can unpack cooking pot recipes directly into Tsuki's cooking pot
+  - Farmer's Delight and Kaleidoscope Cookery pot recipes are also exposed to packagers and Maid Restaurant, since they are converted into native cooking pot recipes on the server
   - Create mechanical arms can insert serving containers into and extract meals from Tsuki's cooking pot
     - Mirrors Central Kitchen's Farmer's Delight cooking pot arm point
   - Packagers can unpack the item ingredients of cooking pot recipes that also require a fluid, because the fluid can be supplied separately (for example by Create Fluid Logistics)
@@ -75,6 +94,8 @@
 - Maid Restaurant
   - Tsuki's cooking pot is registered as a restaurant work block and cooking capability
   - The chopping board, shaker, fermenter, distiller and stone mortar now also expose Maid Restaurant cooking capabilities
+  - The stone mortar capability respects each recipe's per-craft input count
+  - The shaker capability now accumulates shake progress instead of completing a drink in a single tick
 - Better Combat
   - Katanas, tachi, kodachi, shinai, knives, hammers, pickaxes and the broom now use Better Combat weapon attributes
 - Aquaculture 2 / Tide 2
@@ -83,7 +104,7 @@
   - Tsuki crops and seeds are assigned to spring, summer, autumn and winter crop tags
   - Sakura and ume saplings are limited to spring, and maple saplings to autumn
 - Diet
-  - Diet group tags are generated from Tsuki's existing TFC FoodInfo nutrient data
+  - Diet group tags are generated from Tsuki's existing TFC FoodInfo nutrient data for both AppleSeed Edition and Diet Revived
   - Sugar classification is indirected through `tsuki:diet_sugars`, which data packs can replace to override the defaults
 - Youkai's Homecoming (unofficial 1.21.1 port) / Youkais' Feasts
   - Green and black tea leaves are now interchangeable through `c:tea_leaves/green` and `c:tea_leaves/black`
@@ -92,7 +113,7 @@
   - Rice, cabbage, onion, tomato, cucumber, dough, egg, milk, raw fish, soybean, red bean and grape tags are now shared
   - Youkai's Homecoming raw and cooked fish (tuna, crab, eel) are now accepted by Tsuki's fish tags
   - Public `c:` aliases such as `c:foods/raw_fish`, `c:foods/rice`, `c:foods/milk` and `c:milks` are now provided for other mods
-  - Tsuki cooked rice, tofu and natto are exposed to Youkai's corresponding tags
+  - Tsuki cooked rice and natto are exposed to Youkai's corresponding tags
   - Cucumber, soybean and grape compatibility now uses the shared/common item tags where Youkai provides them
 - Crabber's Delight
   - Tsuki shrimp is now part of `crabbersdelight:raw_seafood`
@@ -103,6 +124,7 @@
 ## Others
 
 - Optional integrations are declared as compile-only dependencies and only register when every required mod is loaded
+- Optional integrations are registered through a single registry, and a failing integration is logged instead of preventing Tsuki from starting
 - The compat page in the in-game guide was updated for the new integrations
 
 # Tsuki 1.9.1

@@ -5,11 +5,14 @@ import cn.mcmod.tsuki.compat.ageratum.TsukiAgeratumCompat;
 import cn.mcmod.tsuki.compat.createcentralkitchen.TsukiCentralKitchenCompat;
 import cn.mcmod.tsuki.compat.guideme.TsukiGuideCompat;
 import cn.mcmod.tsuki.compat.guideme.TsukiGuideMeCompat;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.compat.lithostitched.TsukiLithostitchedCompat;
 import cn.mcmod.tsuki.compat.maidrestaurant.TsukiMaidRestaurantCompat;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.OnDatapackSyncEvent;
 
 /**
  * Single entry point for every optional mod integration.
@@ -30,6 +33,13 @@ public final class TsukiCompatRegistry {
         if (isLoaded("create_central_kitchen", "create")) {
             runSafely("create_central_kitchen arm points",
                     () -> TsukiCentralKitchenCompat.registerArmPoints(modEventBus));
+        }
+        if (isLoaded("kaleidoscope_tavern")) {
+            NeoForge.EVENT_BUS.addListener((OnDatapackSyncEvent event) -> TavernShakerCompat.clearCache());
+        }
+        if (isLoaded("farmersdelight") || isLoaded("kaleidoscope_cookery")) {
+            NeoForge.EVENT_BUS.addListener(TsukiCookingPotCompatRecipes::onServerStarted);
+            NeoForge.EVENT_BUS.addListener(TsukiCookingPotCompatRecipes::onDatapackSync);
         }
         initGuide();
     }

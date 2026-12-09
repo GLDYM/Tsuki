@@ -689,7 +689,12 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
         this.tag(TsukiItemTags.FOODS_CABBAGE).addTag(TsukiItemTags.CROPS_CABBAGE);
         this.tag(TsukiItemTags.FOODS_ONION).addTag(TsukiItemTags.CROPS_ONION);
         this.tag(TsukiItemTags.FOODS_TOMATO).addTag(TsukiItemTags.CROPS_TOMATO);
-        this.tag(TsukiItemTags.FOODS_DOUGH).addTag(TsukiItemTags.DOUGH);
+        // Do not reference #c:dough here: Kaleidoscope Cookery's #c:dough references
+        // #c:foods/dough, which would make the two tags form a cycle and fail to load.
+        this.tag(TsukiItemTags.FOODS_DOUGH)
+                .addTag(TsukiItemTags.DOUGH_WHEAT)
+                .addTag(TsukiItemTags.DOUGH_BUCKWHEAT)
+                .addTag(TsukiItemTags.DOUGH_RICE);
         this.tag(TsukiItemTags.FOODS_EGGS).addTag(TsukiItemTags.EGGS);
         this.tag(TsukiItemTags.MILKS).addTag(TsukiItemTags.MILK);
         this.tag(TsukiItemTags.FOODS_MILK).addTag(TsukiItemTags.MILK);
@@ -716,8 +721,6 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
 
         this.tag(TsukiItemTags.YOUKAI_COOKED_RICE)
                 .add(FoodRegistry.CUISINES.get(TsukiCuisineSet.RICE_COOKED).get());
-        this.tag(TsukiItemTags.YOUKAI_TOFU)
-                .add(FoodRegistry.FOODSET.get(TsukiFoodSet.TOFU).get());
         this.tag(TsukiItemTags.YOUKAI_NATTOU)
                 .add(FoodRegistry.FOODSET.get(TsukiFoodSet.NATTO).get());
     }

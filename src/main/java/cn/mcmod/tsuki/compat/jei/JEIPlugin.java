@@ -111,9 +111,9 @@ public class JEIPlugin implements IModPlugin {
     public void registerRecipes(IRecipeRegistration registration) {
         List<CookingPotRecipe> cookingRecipes = new java.util.ArrayList<>(
                 findRecipesByType(RecipeTypeRegistry.COOKING_RECIPE_TYPE.get()));
-        cookingRecipes.addAll(FDCookingPotCompat.getAllForJei(MC.level));
-        cookingRecipes.addAll(KCCookingPotCompat.getAllForJei(MC.level));
-        cookingRecipes.addAll(KCPotCompat.getAllForJei(MC.level));
+        addMissingCookingRecipes(cookingRecipes, FDCookingPotCompat.getAllForJei(MC.level));
+        addMissingCookingRecipes(cookingRecipes, KCCookingPotCompat.getAllForJei(MC.level));
+        addMissingCookingRecipes(cookingRecipes, KCPotCompat.getAllForJei(MC.level));
         registration.addRecipes(COOKING_POT_JEI_TYPE, cookingRecipes);
         registration.addRecipes(STONE_MORTAR_JEI_TYPE,
                 findRecipesByType(RecipeTypeRegistry.STONE_MORTAR_RECIPE_TYPE.get()));
@@ -180,6 +180,19 @@ public class JEIPlugin implements IModPlugin {
         registration.addRecipeTransferHandler(StoneMortarContainer.class, null, STONE_MORTAR_JEI_TYPE, 0, 4, 6, 36);
         registration.addRecipeTransferHandler(FermenterContainer.class, null, FERMENTER_JEI_TYPE, 0, 3, 6, 36);
         registration.addRecipeTransferHandler(DistillerContainer.class, null, DISTILLER_JEI_TYPE, 0, 3, 6, 36);
+    }
+
+    private static void addMissingCookingRecipes(List<CookingPotRecipe> target, List<CookingPotRecipe> candidates) {
+        if (MC.level == null) {
+            target.addAll(candidates);
+            return;
+        }
+        for (CookingPotRecipe recipe : candidates) {
+            if (recipe.getId() != null && MC.level.getRecipeManager().byKey(recipe.getId()).isPresent()) {
+                continue;
+            }
+            target.add(recipe);
+        }
     }
 
     @Override
