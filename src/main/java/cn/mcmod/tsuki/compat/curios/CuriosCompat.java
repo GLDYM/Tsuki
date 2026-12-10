@@ -12,7 +12,6 @@ public final class CuriosCompat {
     private CuriosCompat() {
     }
 
-    /** Lazily resolved once; Curios cannot be loaded later than the first gameplay call. */
     private static final class Loaded {
         private static final boolean CURIOS = ModList.get().isLoaded("curios");
     }

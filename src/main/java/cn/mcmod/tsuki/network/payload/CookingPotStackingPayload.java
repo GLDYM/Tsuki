@@ -8,11 +8,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 
-/**
- * Carries the client-side "allow stacking in cooking pot inputs" setting to the
- * server. The server owns the actual inventory mutation, so it needs a copy of
- * the client preference instead of reading the client-only config spec.
- */
 public record CookingPotStackingPayload(boolean allowStacking) implements CustomPacketPayload {
     public static final String KEY = Tsuki.MODID + ":allow_cooking_pot_stacking";
     public static final Type<CookingPotStackingPayload> TYPE = new Type<>(

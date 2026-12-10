@@ -13,12 +13,14 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
- * Gives the Yata no Kagami its noclip behaviour.
+ * Mixin for the Yata no Kagami CreativeNoClip.
  * <p>
  * Older versions redirected every {@code Player#isSpectator()} call inside {@code tick},
  * {@code aiStep} and {@code updatePlayerPose}. That conflicted with other mods that also
  * redirected the same invocation, so this mixin re-implements the three spectator side
  * effects directly instead of touching {@code isSpectator()} at all.
+ * <p>
+ * I don't know why somebody tried to mixin {@code isSpectator()} and crashed the Carpet Implementation.
  */
 @Mixin(Player.class)
 public abstract class YataNoKagamiPlayerMixin extends LivingEntity {
@@ -26,12 +28,6 @@ public abstract class YataNoKagamiPlayerMixin extends LivingEntity {
         super(type, level);
     }
 
-    /**
-     * Replaces {@code this.noPhysics = this.isSpectator()} / {@code setOnGround(false)} from
-     * {@code Player#tick}. {@code aiStep} runs after that assignment and before the entity moves,
-     * so setting the flags here keeps the flags for the whole movement step without matching the
-     * {@code isSpectator()} instruction.
-     */
     @Inject(method = "aiStep", at = @At("HEAD"))
     private void tsuki$applyNoPhysics(CallbackInfo callback) {
         if (YataNoKagamiHelper.isActive((Player) (Object) this)) {
@@ -40,11 +36,6 @@ public abstract class YataNoKagamiPlayerMixin extends LivingEntity {
         }
     }
 
-    /**
-     * Replaces the {@code isSpectator()} check that stops the player from touching nearby
-     * entities in {@code Player#aiStep}. That call site is a very common redirect target for
-     * other mods, so hooking {@code touch} avoids the collision entirely.
-     */
     @Inject(method = "touch", at = @At("HEAD"), cancellable = true)
     private void tsuki$skipEntityTouch(Entity entity, CallbackInfo callback) {
         if (YataNoKagamiHelper.isActive((Player) (Object) this)) {
@@ -52,11 +43,6 @@ public abstract class YataNoKagamiPlayerMixin extends LivingEntity {
         }
     }
 
-    /**
-     * Replaces the {@code isSpectator()} check in {@code Player#updatePlayerPose} that keeps the
-     * desired pose without testing whether the player fits. With noclip enabled the player never
-     * collides, so the desired pose can be applied directly.
-     */
     @Inject(method = "updatePlayerPose", at = @At("TAIL"))
     private void tsuki$forceDesiredPose(CallbackInfo callback) {
         Player player = (Player) (Object) this;

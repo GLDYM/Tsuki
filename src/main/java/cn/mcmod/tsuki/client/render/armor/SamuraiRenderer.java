@@ -48,7 +48,6 @@ public class SamuraiRenderer extends GeoArmorRenderer<SamuraiItem> {
 
     @Override
     protected void applyBoneVisibilityBySlot(EquipmentSlot currentSlot) {
-        // Need Test.
         setAllBonesVisible(false);
         HumanoidModel<?> model = this;
 

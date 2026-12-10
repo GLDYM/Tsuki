@@ -36,9 +36,6 @@ public class MapleTreeSapLogBlock extends RotatedPillarBlock {
         if (!worldIn.isAreaLoaded(pos, 1)) {
             return;
         }
-        // A carved sap log that has been drained by a spile eventually returns
-        // to a normal log on a random tick. Non-exhausted logs stay carved so
-        // they remain tappable.
         if (state.getValue(EXHAUSTION)) {
             worldIn.setBlockAndUpdate(pos, BlockRegistry.MAPLE_LOG.get().withPropertiesOf(state));
         }

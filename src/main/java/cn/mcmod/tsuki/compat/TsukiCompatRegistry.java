@@ -14,13 +14,6 @@ import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.OnDatapackSyncEvent;
 
-/**
- * Single entry point for every optional mod integration.
- * <p>
- * Each block is guarded by {@link ModList} before the integration class is touched, so classes
- * whose dependencies are missing are never loaded. Add new integrations here instead of the main
- * mod class.
- */
 public final class TsukiCompatRegistry {
     private TsukiCompatRegistry() {
     }

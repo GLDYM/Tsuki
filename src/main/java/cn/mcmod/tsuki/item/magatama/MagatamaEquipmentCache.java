@@ -10,14 +10,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
-/**
- * Per-player cache of equipped magatama stacks.
- * <p>
- * The hotbar, off-hand and Curios inventory are scanned once per player tick; later calls in the
- * same tick reuse the result. The scan lives here instead of {@link Item#inventoryTick} on purpose:
- * {@code Player#aiStep} calls {@code Inventory#tick()} only after its own head, so an item-driven
- * marker would be too late for hooks such as the Yata no Kagami {@code aiStep} patch.
- */
 public final class MagatamaEquipmentCache {
     private static final int HOTBAR_SIZE = 9;
     private static final Map<Player, State> STATES = new WeakHashMap<>();

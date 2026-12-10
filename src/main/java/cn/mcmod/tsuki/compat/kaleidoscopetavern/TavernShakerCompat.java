@@ -21,14 +21,6 @@ import net.minecraft.world.level.Level;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.items.wrapper.RecipeWrapper;
 
-/**
- * Bridges Kaleidoscope Tavern's shaker (mixology) recipes into Tsuki's shaker.
- * A player can use Tavern cocktail recipes directly in the Tsuki shaker.
- * <p>
- * Tavern recipes are converted lazily and cached per level, so a shaker lookup does not rebuild
- * every Tavern recipe. The cache is dropped when the level's {@link RecipeManager} instance
- * changes (world load / datapack reload), which is what NeoForge does on a resource reload.
- */
 public final class TavernShakerCompat {
     public static final String MOD_ID = "kaleidoscope_tavern";
     private static final String COMPAT_ID_PREFIX = "shaker_compat/";
