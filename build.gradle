@@ -163,19 +163,17 @@ dependencies {
     // Kaleidoscope Tavern
     compileOnly "maven.modrinth:kaleidoscopetavern:${kaleidoscope_tavern_version}"
     // Every Compat + Moonlight
-    // Curse Maven is used here because Modrinth Maven serves the Fabric artifact for this version.
     compileOnly "curse.maven:every-compat-628539:9818953"
     compileOnly "maven.modrinth:moonlight:${moonlight_version}"
     // Create: Central Kitchen
     compileOnly "maven.modrinth:create-central-kitchen:${create_central_kitchen_version}"
     compileOnly("com.simibubi.create:create-${mc_version}:${create_version}") {
-        // The official jar is self-contained (Ponder/Flywheel/Registrate are jar-jarred);
-        // its POM lists them as runtime dependencies on repositories we do not declare.
         transitive = false
     }
     // Maid Restaurant + Touhou Little Maid
-    compileOnly "maven.modrinth:maid-restaurant:${maid_restaurant_version}"
     compileOnly "maven.modrinth:touhou-little-maid:${touhou_little_maid_version}"
+    compileOnly "maven.modrinth:maid-restaurant:${maid_restaurant_version}"
+
 
     // Dev Tools
     // MCMOD Export Tool

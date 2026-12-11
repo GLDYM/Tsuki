@@ -7,32 +7,44 @@
         "aspect": "thaumaturge:cognitio"
       },
       {
-        "amount": 2,
+        "amount": 3,
         "aspect": "thaumaturge:fabrico"
       },
       {
-        "amount": 2,
+        "amount": 5,
         "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:sensus"
       }
     ],
     "tsuki:samurai_illager": [
       {
-        "amount": 5,
+        "amount": 6,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 8,
         "aspect": "thaumaturge:humanus"
       },
       {
-        "amount": 5,
+        "amount": 6,
         "aspect": "thaumaturge:instrumentum"
       },
       {
-        "amount": 5,
-        "aspect": "thaumaturge:mortuus"
+        "amount": 3,
+        "aspect": "thaumaturge:ordo"
       }
     ],
     "tsuki:seat": [
       {
         "amount": 1,
         "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
       },
       {
         "amount": 1,

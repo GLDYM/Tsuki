@@ -38,7 +38,8 @@ public class DataGen {
                 new TsukiBiomeTagProvider(packOutput, provider, Tsuki.MODID, existingFileHelper));
         dataGenerator.addProvider(event.includeServer(),
                 new TsukiPoiTypeTagsProvider(packOutput, provider, existingFileHelper));
-        dataGenerator.addProvider(event.includeServer(), new TsukiRecipeProvider(packOutput, provider));
+        TsukiRecipeProvider recipeProvider = new TsukiRecipeProvider(packOutput, provider);
+        dataGenerator.addProvider(event.includeServer(), recipeProvider);
         dataGenerator.addProvider(event.includeServer(), new TsukiLootTableProvider(packOutput, provider));
         dataGenerator.addProvider(event.includeServer(),
                 new TsukiAdvancementProvider(packOutput, provider, existingFileHelper));
@@ -52,6 +53,7 @@ public class DataGen {
         dataGenerator.addProvider(event.includeServer(),
                 new TsukiTFCFoodCompatProvider(packOutput, existingFileHelper));
         dataGenerator.addProvider(event.includeServer(), new TsukiDietTagProvider(packOutput));
-        dataGenerator.addProvider(event.includeServer(), new TsukiThaumaturgeAspectProvider(packOutput));
+        dataGenerator.addProvider(event.includeServer(),
+                new TsukiThaumaturgeAspectProvider(packOutput, recipeProvider::written));
     }
 }

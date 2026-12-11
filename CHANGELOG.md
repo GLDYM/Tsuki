@@ -51,8 +51,6 @@
 - Fixed the Mythic Pickaxe level-up loop hanging when the configured EXP threshold is 1 or lower
 - Fixed the Noren and Teishoku (Finished) blocks being destroyed on the client as well as on the server
 - Fixed Chopping Board cutting particles using `Math.random()` instead of the level's random source
-- Fixed Maid Restaurant using one cached container ingredient for every item with the same container item, ignoring item components
-- Maid Restaurant now collects finished output before checking heat/fluid, so a cold or fluid-mismatched machine does not strand meals
 - Fixed component-carrying meals and machine outputs being merged with stacks that only shared the same item
   - Applies to the Cooking Pot, Stone Mortar, Distiller and Fermenter
 - Fixed the Nabe and Teishoku being eaten on the client as well as on the server
@@ -60,9 +58,7 @@
 - Fixed crops replacing dirt with farmland on the client
 - Fixed the broom throwing when used without a player, such as from a dispenser
 - Fixed experience splitting using `Math.random()` instead of the level's random source
-- Fixed Kaleidoscope Tavern shaker recipes remaining stale after a client recipe reload
 - Fixed `c:foods/dough` forming a tag cycle with Kaleidoscope Cookery's `c:dough` tag
-- Fixed Maid Restaurant failing to feed a machine when an ingredient was split across several inventory slots
 
 ## Compat
 

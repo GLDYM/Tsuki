@@ -31,6 +31,7 @@ import java.util.function.Supplier;
 import java.util.stream.Stream;
 import java.util.concurrent.CompletableFuture;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger.TriggerInstance;
+import net.minecraft.data.CachedOutput;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
@@ -60,8 +61,31 @@ import net.neoforged.neoforge.fluids.FluidStack;
 import vectorwing.farmersdelight.common.registry.ModItems;
 
 public class TsukiRecipeProvider extends AbstractRecipeProvider {
+    /**
+     * Completes with the future produced by {@link #run(CachedOutput, HolderLookup.Provider)} once
+     * the recipe-writing phase starts. The Thaumaturge aspect provider waits on this so it reads the
+     * freshly written recipe files instead of stale output from a previous datagen run.
+     */
+    private final CompletableFuture<CompletableFuture<?>> writtenSignal = new CompletableFuture<>();
+
     public TsukiRecipeProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> provider) {
         super(packOutput, Tsuki.MODID, provider);
+    }
+
+    public CompletableFuture<?> written() {
+        return this.writtenSignal.thenCompose(future -> future);
+    }
+
+    @Override
+    protected CompletableFuture<?> run(CachedOutput output, HolderLookup.Provider registries) {
+        try {
+            CompletableFuture<?> future = super.run(output, registries);
+            this.writtenSignal.complete(future);
+            return future;
+        } catch (RuntimeException exception) {
+            this.writtenSignal.completeExceptionally(exception);
+            throw exception;
+        }
     }
 
     protected void buildRecipes(RecipeOutput consumer) {
