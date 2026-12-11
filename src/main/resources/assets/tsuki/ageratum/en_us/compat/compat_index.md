@@ -29,6 +29,5 @@ navigation:
 - Better Combat: Katanas, tachi, kodachi, shinai, knives, hammers, pickaxes and the broom use Better Combat weapon attributes.
 - Aquaculture 2 / Tide 2: Their raw and cooked fish are accepted by Tsuki's fish tags and recipes.
 - Serene Seasons: Tsuki crops, seeds and saplings are assigned to seasonal crop tags.
-- Diet: Diet group tags are generated from Tsuki's existing TFC nutrient data.
 - Thaumaturge: Tsuki items and entities expose generated Thaumaturge aspects.
 - Touhou Little Maid: Unfinished altars may generate randomly in the world. All Tsuki foods are edible by maids through their food component.

@@ -29,6 +29,5 @@ navigation:
 - Better Combat：刀、太刀、小太刀、竹刀、厨刀、锤、镐与扫帚使用 Better Combat 的武器属性。
 - Aquaculture 2 / Tide 2：它们的生鱼与熟鱼已加入 Tsuki 的鱼类标签与配方。
 - 宁静四季：Tsuki 的作物、种子与树苗已加入季节作物标签。
-- Diet：根据现有的 TFC 营养数据生成 Diet 食物分组标签。
 - 神秘学（Thaumaturge）：Tsuki 的物品与实体已生成对应的要素。
 - 车万女仆：世界中会随机生成未完成的祭坛。女仆可通过食物组件直接食用所有 Tsuki 食物。

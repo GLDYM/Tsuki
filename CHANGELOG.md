@@ -57,6 +57,7 @@
 - Fixed pepper and vanilla crop splints being broken on the client when their support block changed
 - Fixed crops replacing dirt with farmland on the client
 - Fixed the broom throwing when used without a player, such as from a dispenser
+- Fixed the broom using Better Combat's staff animation and striking with its handle; it now uses the scythe sweeping animation and grip
 - Fixed experience splitting using `Math.random()` instead of the level's random source
 - Fixed `c:foods/dough` forming a tag cycle with Kaleidoscope Cookery's `c:dough` tag
 
@@ -99,9 +100,6 @@
 - Serene Seasons
   - Tsuki crops and seeds are assigned to spring, summer, autumn and winter crop tags
   - Sakura and ume saplings are limited to spring, and maple saplings to autumn
-- Diet
-  - Diet group tags are generated from Tsuki's existing TFC FoodInfo nutrient data for both AppleSeed Edition and Diet Revived
-  - Sugar classification is indirected through `tsuki:diet_sugars`, which data packs can replace to override the defaults
 - Youkai's Homecoming (unofficial 1.21.1 port) / Youkais' Feasts
   - Green and black tea leaves are now interchangeable through `c:tea_leaves/green` and `c:tea_leaves/black`
   - Added the general `c:tea_leaves` tag on top of the green and black sub-tags

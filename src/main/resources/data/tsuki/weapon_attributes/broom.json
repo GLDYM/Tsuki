@@ -1,3 +1,6 @@
 {
-  "parent": "bettercombat:staff"
+  "parent": "bettercombat:scythe",
+  "attributes": {
+    "category": "broom"
+  }
 }

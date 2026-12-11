@@ -31,6 +31,5 @@ navigation:
 - Better Combat: 刀、太刀、小太刀、竹刀、包丁、ハンマー、ピッケル、箒に Better Combat の武器属性を適用します。
 - Aquaculture 2 / Tide 2: 生魚と焼き魚を Tsuki の魚タグとレシピで利用できます。
 - Serene Seasons: Tsuki の作物、種、苗木を季節作物タグに追加します。
-- Diet: 既存の TFC 栄養データから Diet の食品グループタグを生成します。
 - Thaumaturge: Tsuki のアイテムとエンティティに Thaumaturge の要素が生成されます。
 - Touhou Little Maid: 未完成の祭壇がワールド内に生成されることがあります。メイドは食物コンポーネントを持つすべての Tsuki 料理を食べられます。
