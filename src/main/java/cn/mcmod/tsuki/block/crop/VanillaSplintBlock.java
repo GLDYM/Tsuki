@@ -42,8 +42,7 @@ public class VanillaSplintBlock extends Block {
                 .mapColor(MapColor.WOOD)
                 .strength(2.0F)
                 .sound(SoundType.WOOD)
-                .noOcclusion()
-                .randomTicks());
+                .noOcclusion());
     }
 
     @Override
@@ -87,7 +86,7 @@ public class VanillaSplintBlock extends Block {
     public void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos fromPos,
             boolean isMoving) {
         super.neighborChanged(state, level, pos, block, fromPos, isMoving);
-        if (!this.canSurvive(state, level, pos)) {
+        if (!level.isClientSide && !this.canSurvive(state, level, pos)) {
             level.destroyBlock(pos, true);
         }
     }

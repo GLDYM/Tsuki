@@ -81,6 +81,10 @@ repositories {
     mavenCentral()
     maven { url = 'https://maven.neoforged.net/releases' }
     maven { url = 'https://maven.minecraftforge.net/' }
+    maven {
+        name = "Create"
+        url = "https://maven.createmod.net"
+    }
     maven { url = 'https://maven.parchmentmc.org' }
     maven { url = "https://maven.theillusivec4.top/" }
     maven {
@@ -156,6 +160,20 @@ dependencies {
     // Lithostitched
     compileOnly "maven.modrinth:lithostitched:${lithostitched_version}"
     runtimeOnly "maven.modrinth:lithostitched:${lithostitched_version}"
+    // Kaleidoscope Tavern
+    compileOnly "maven.modrinth:kaleidoscopetavern:${kaleidoscope_tavern_version}"
+    // Every Compat + Moonlight
+    compileOnly "curse.maven:every-compat-628539:9818953"
+    compileOnly "maven.modrinth:moonlight:${moonlight_version}"
+    // Create: Central Kitchen
+    compileOnly "maven.modrinth:create-central-kitchen:${create_central_kitchen_version}"
+    compileOnly("com.simibubi.create:create-${mc_version}:${create_version}") {
+        transitive = false
+    }
+    // Maid Restaurant + Touhou Little Maid
+    compileOnly "maven.modrinth:touhou-little-maid:${touhou_little_maid_version}"
+    compileOnly "maven.modrinth:maid-restaurant:${maid_restaurant_version}"
+
 
     // Dev Tools
     // MCMOD Export Tool
@@ -163,7 +181,9 @@ dependencies {
     // Loot Info
     runtimeOnly "curse.maven:advanced-loot-info-1205426:7938903"
     // We need a tech mod to test fluid.
-    runtimeOnly "curse.maven:create-328085:7963363"
+    runtimeOnly("com.simibubi.create:create-${mc_version}:${create_version}") {
+        transitive = false
+    }
     runtimeOnly "maven.modrinth:worldedit:7.3.8"
 
     // Guide

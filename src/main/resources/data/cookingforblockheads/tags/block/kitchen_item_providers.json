@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:chopping_board",
+    "tsuki:stone_mortar",
+    "tsuki:fermenter",
+    "tsuki:distiller",
+    "tsuki:cooking_pot"
+  ]
+}

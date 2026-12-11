@@ -1,7 +1,7 @@
 {
   "conditions": [
     {
-      "chance": 0.625,
+      "chance": 0.25,
       "condition": "minecraft:random_chance"
     },
     {

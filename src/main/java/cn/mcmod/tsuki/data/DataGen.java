@@ -3,7 +3,9 @@ package cn.mcmod.tsuki.data;
 import cn.mcmod.tsuki.Tsuki;
 import cn.mcmod.tsuki.data.client.TsukiBlockStateProvider;
 import cn.mcmod.tsuki.data.client.TsukiItemModelProvider;
+import cn.mcmod.tsuki.data.compat.TsukiDietTagProvider;
 import cn.mcmod.tsuki.data.compat.TsukiTFCFoodCompatProvider;
+import cn.mcmod.tsuki.data.compat.TsukiThaumaturgeAspectProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -36,7 +38,8 @@ public class DataGen {
                 new TsukiBiomeTagProvider(packOutput, provider, Tsuki.MODID, existingFileHelper));
         dataGenerator.addProvider(event.includeServer(),
                 new TsukiPoiTypeTagsProvider(packOutput, provider, existingFileHelper));
-        dataGenerator.addProvider(event.includeServer(), new TsukiRecipeProvider(packOutput, provider));
+        TsukiRecipeProvider recipeProvider = new TsukiRecipeProvider(packOutput, provider);
+        dataGenerator.addProvider(event.includeServer(), recipeProvider);
         dataGenerator.addProvider(event.includeServer(), new TsukiLootTableProvider(packOutput, provider));
         dataGenerator.addProvider(event.includeServer(),
                 new TsukiAdvancementProvider(packOutput, provider, existingFileHelper));
@@ -44,10 +47,13 @@ public class DataGen {
         dataGenerator.addProvider(event.includeServer(), new TsukiEnchantmentProvider(packOutput, provider));
         dataGenerator.addProvider(event.includeServer(),
                 new TsukiEnchantmentTagProvider(packOutput, provider, existingFileHelper));
-        dataGenerator.addProvider(event.includeServer(), new TsukiCompostableDataMapProvider(packOutput, provider));
+        dataGenerator.addProvider(event.includeServer(), new TsukiDataMapProvider(packOutput, provider));
         // dataGenerator.addProvider(event.includeServer(),new
         // TsukiLootModifierProvider(packOutput, provider, Tsuki.MODID));
         dataGenerator.addProvider(event.includeServer(),
                 new TsukiTFCFoodCompatProvider(packOutput, existingFileHelper));
+        dataGenerator.addProvider(event.includeServer(), new TsukiDietTagProvider(packOutput));
+        dataGenerator.addProvider(event.includeServer(),
+                new TsukiThaumaturgeAspectProvider(packOutput, recipeProvider::written));
     }
 }

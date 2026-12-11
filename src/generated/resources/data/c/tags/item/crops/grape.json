@@ -1,5 +1,9 @@
 {
   "values": [
-    "tsuki:grape"
+    "tsuki:grape",
+    {
+      "id": "#c:fruits/grape",
+      "required": false
+    }
   ]
 }

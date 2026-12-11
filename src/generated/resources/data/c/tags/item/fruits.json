@@ -7,6 +7,10 @@
     "tsuki:grape_green",
     "tsuki:lemon",
     "tsuki:lime",
-    "tsuki:chestnut"
+    "tsuki:chestnut",
+    {
+      "id": "#c:fruits/grape",
+      "required": false
+    }
   ]
 }

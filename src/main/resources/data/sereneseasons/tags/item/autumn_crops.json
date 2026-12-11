@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:rice_seeds",
+    "tsuki:buckwheat",
+    "tsuki:taro",
+    "tsuki:red_bean",
+    "tsuki:soybean",
+    "tsuki:rapeseeds",
+    "tsuki:grape_seeds",
+    "tsuki:hop",
+    "tsuki:maple_sapling_red",
+    "tsuki:maple_sapling_green",
+    "tsuki:maple_sapling_yellow",
+    "tsuki:maple_sapling_orange"
+  ]
+}

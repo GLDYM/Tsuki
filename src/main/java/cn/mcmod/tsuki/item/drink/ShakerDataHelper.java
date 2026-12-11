@@ -1,6 +1,8 @@
 package cn.mcmod.tsuki.item.drink;
 
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import net.minecraft.core.HolderLookup;
+import net.neoforged.fml.ModList;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
@@ -151,6 +153,12 @@ public final class ShakerDataHelper {
         }
         if (filledStack.getItem() instanceof WineBottleItem wineBottleItem) {
             return new ItemStack(wineBottleItem.getCraftingRemainingItem(filledStack).getItem());
+        }
+        if (ModList.get().isLoaded("kaleidoscope_tavern")) {
+            ItemStack tavernContainer = TavernShakerCompat.getRequiredContainer(filledStack);
+            if (!tavernContainer.isEmpty()) {
+                return tavernContainer;
+            }
         }
         return ItemStack.EMPTY;
     }

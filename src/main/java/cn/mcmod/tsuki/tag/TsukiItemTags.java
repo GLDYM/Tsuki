@@ -120,8 +120,12 @@ public class TsukiItemTags {
     public static final TagKey<Item> CROPS_SUGAR_CANE = TagUtil.forgeItemTag("crops/sugar_cane");
     public static final TagKey<Item> CROPS_COCOA_BEAN = TagUtil.forgeItemTag("crops/cocoa_bean");
     public static final TagKey<Item> CROPS_CACTUS = TagUtil.forgeItemTag("crops/cactus");
+    public static final TagKey<Item> CROPS_CUCUMBER = TagUtil.forgeItemTag("crops/cucumber");
     public static final TagKey<Item> GREEN_TEA_LEAVES = TagUtil.modItemTag(Tsuki.MODID, "green_tea_leaves");
     public static final TagKey<Item> BLACK_TEA_LEAVES = TagUtil.modItemTag(Tsuki.MODID, "black_tea_leaves");
+    public static final TagKey<Item> TEA_LEAVES = TagUtil.forgeItemTag("tea_leaves");
+    public static final TagKey<Item> TEA_LEAVES_GREEN = TagUtil.forgeItemTag("tea_leaves/green");
+    public static final TagKey<Item> TEA_LEAVES_BLACK = TagUtil.forgeItemTag("tea_leaves/black");
 
     public static final TagKey<Item> EGGS = TagUtil.forgeItemTag("eggs");
     public static final TagKey<Item> DASHI = TagUtil.forgeItemTag("dashi");
@@ -141,6 +145,19 @@ public class TsukiItemTags {
 
     public static final TagKey<Item> MILK = TagUtil.forgeItemTag("milk");
     public static final TagKey<Item> MILK_BUCKET = TagUtil.forgeItemTag("milk/milk");
+    public static final TagKey<Item> MILKS = TagUtil.forgeItemTag("milks");
+    public static final TagKey<Item> FOODS_MILK = TagUtil.forgeItemTag("foods/milk");
+    public static final TagKey<Item> FOODS_RAW_FISH = TagUtil.forgeItemTag("foods/raw_fish");
+    public static final TagKey<Item> FOODS_COOKED_FISH = TagUtil.forgeItemTag("foods/cooked_fish");
+    public static final TagKey<Item> FOODS_RICE = TagUtil.forgeItemTag("foods/rice");
+    public static final TagKey<Item> FOODS_BREAD = TagUtil.forgeItemTag("foods/bread");
+    public static final TagKey<Item> FOODS_CABBAGE = TagUtil.forgeItemTag("foods/cabbage");
+    public static final TagKey<Item> FOODS_ONION = TagUtil.forgeItemTag("foods/onion");
+    public static final TagKey<Item> FOODS_TOMATO = TagUtil.forgeItemTag("foods/tomato");
+    public static final TagKey<Item> FOODS_DOUGH = TagUtil.forgeItemTag("foods/dough");
+    public static final TagKey<Item> FOODS_EGGS = TagUtil.forgeItemTag("foods/eggs");
+    public static final TagKey<Item> YOUKAI_COOKED_RICE = TagUtil.modItemTag("youkaishomecoming", "cuisine/cooked_rice");
+    public static final TagKey<Item> YOUKAI_NATTOU = TagUtil.modItemTag("youkaishomecoming", "nattou");
 
     // public static final TagKey<Item> PASTA = TagUtil.forgeItemTag("pasta");
     // public static final TagKey<Item> PASTA_RAW_PASTA =

@@ -2,6 +2,26 @@
   "values": [
     "#c:cooked_fishes/cod",
     "#c:cooked_fishes/salmon",
-    "#tsuki:fishcake"
+    "#tsuki:fishcake",
+    {
+      "id": "#youkaishomecoming:cooked_tuna",
+      "required": false
+    },
+    {
+      "id": "#youkaishomecoming:cooked_crab",
+      "required": false
+    },
+    {
+      "id": "#youkaishomecoming:cooked_eel",
+      "required": false
+    },
+    {
+      "id": "#tide:cooked_fish",
+      "required": false
+    },
+    {
+      "id": "aquaculture:fish_fillet_cooked",
+      "required": false
+    }
   ]
 }

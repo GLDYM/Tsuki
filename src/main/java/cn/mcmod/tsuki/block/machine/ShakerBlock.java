@@ -1,7 +1,9 @@
 package cn.mcmod.tsuki.block.machine;
 
 import cn.mcmod.tsuki.block.entity.ShakerBlockEntity;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.init.block.BlockEntityRegistry;
+import net.neoforged.fml.ModList;
 import cn.mcmod.tsuki.init.item.DrinkRegistry;
 import cn.mcmod.tsuki.init.item.enums.TsukiWineBottleSet;
 import cn.mcmod.tsuki.item.drink.DrinkItem;
@@ -177,7 +179,9 @@ public class ShakerBlock extends BaseEntityBlock {
             ShakerBlockEntity shaker) {
         ItemStack heldStack = player.getItemInHand(hand);
         int emptySlot = shaker.findFirstEmptyInputSlot();
-        if (emptySlot < 0 || heldStack.isEmpty() || heldStack.is(TsukiItemTags.INGREDIENT_BLACKLIST)) {
+        if (emptySlot < 0 || heldStack.isEmpty() || heldStack.is(TsukiItemTags.INGREDIENT_BLACKLIST)
+                || (ModList.get().isLoaded("kaleidoscope_tavern")
+                        && !TavernShakerCompat.isValidShakerIngredient(heldStack))) {
             return false;
         }
 
@@ -197,6 +201,10 @@ public class ShakerBlock extends BaseEntityBlock {
             } else if (heldStack.hasCraftingRemainingItem()) {
                 returnedContainer = heldStack.getCraftingRemainingItem();
             }
+        }
+
+        if (level.isClientSide) {
+            return true;
         }
 
         shaker.getInventory().setStackInSlot(emptySlot, storedIngredient);
@@ -253,7 +261,13 @@ public class ShakerBlock extends BaseEntityBlock {
 
     private boolean takeInputWithoutContainer(Level level, BlockPos pos, Player player, ShakerBlockEntity shaker) {
         int slot = findLastLooseInputSlot(shaker);
-        if (slot >= 0 && takeOne(shaker, player, slot, false)) {
+        if (slot < 0) {
+            return false;
+        }
+        if (level.isClientSide) {
+            return true;
+        }
+        if (takeOne(shaker, player, slot, false)) {
             level.playSound(null, pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 0.3F, 1.0F);
             return true;
         }

@@ -12,6 +12,7 @@ import cn.mcmod.tsuki.compat.farmersdelight.FDChoppingBoardCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCChoppingBoardCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCPotCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCCookingPotCompat;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.compat.jei.category.ChoppingCategory;
 import cn.mcmod.tsuki.compat.jei.category.CookingPotCategory;
 import cn.mcmod.tsuki.compat.jei.category.DistillerCategory;
@@ -110,15 +111,18 @@ public class JEIPlugin implements IModPlugin {
     public void registerRecipes(IRecipeRegistration registration) {
         List<CookingPotRecipe> cookingRecipes = new java.util.ArrayList<>(
                 findRecipesByType(RecipeTypeRegistry.COOKING_RECIPE_TYPE.get()));
-        cookingRecipes.addAll(FDCookingPotCompat.getAllForJei(MC.level));
-        cookingRecipes.addAll(KCCookingPotCompat.getAllForJei(MC.level));
-        cookingRecipes.addAll(KCPotCompat.getAllForJei(MC.level));
+        addMissingCookingRecipes(cookingRecipes, FDCookingPotCompat.getAllForJei(MC.level));
+        addMissingCookingRecipes(cookingRecipes, KCCookingPotCompat.getAllForJei(MC.level));
+        addMissingCookingRecipes(cookingRecipes, KCPotCompat.getAllForJei(MC.level));
         registration.addRecipes(COOKING_POT_JEI_TYPE, cookingRecipes);
         registration.addRecipes(STONE_MORTAR_JEI_TYPE,
                 findRecipesByType(RecipeTypeRegistry.STONE_MORTAR_RECIPE_TYPE.get()));
         registration.addRecipes(FERMENTER_JEI_TYPE, findRecipesByType(RecipeTypeRegistry.FERMENTER_RECIPE_TYPE.get()));
         registration.addRecipes(DISTILLER_JEI_TYPE, findRecipesByType(RecipeTypeRegistry.DISTILLER_RECIPE_TYPE.get()));
-        registration.addRecipes(SHAKER_JEI_TYPE, findRecipesByType(RecipeTypeRegistry.SHAKER_RECIPE_TYPE.get()));
+        List<ShakerRecipe> shakerRecipes = new java.util.ArrayList<>(
+                findRecipesByType(RecipeTypeRegistry.SHAKER_RECIPE_TYPE.get()));
+        shakerRecipes.addAll(TavernShakerCompat.getAllForJei(MC.level));
+        registration.addRecipes(SHAKER_JEI_TYPE, shakerRecipes);
         List<ChoppingRecipe> choppingRecipes = new java.util.ArrayList<>(
                 findRecipesByType(RecipeTypeRegistry.CHOPPING_RECIPE_TYPE.get()));
         choppingRecipes.addAll(FDChoppingBoardCompat.getAllForJei(MC.level));
@@ -176,6 +180,19 @@ public class JEIPlugin implements IModPlugin {
         registration.addRecipeTransferHandler(StoneMortarContainer.class, null, STONE_MORTAR_JEI_TYPE, 0, 4, 6, 36);
         registration.addRecipeTransferHandler(FermenterContainer.class, null, FERMENTER_JEI_TYPE, 0, 3, 6, 36);
         registration.addRecipeTransferHandler(DistillerContainer.class, null, DISTILLER_JEI_TYPE, 0, 3, 6, 36);
+    }
+
+    private static void addMissingCookingRecipes(List<CookingPotRecipe> target, List<CookingPotRecipe> candidates) {
+        if (MC.level == null) {
+            target.addAll(candidates);
+            return;
+        }
+        for (CookingPotRecipe recipe : candidates) {
+            if (recipe.getId() != null && MC.level.getRecipeManager().byKey(recipe.getId()).isPresent()) {
+                continue;
+            }
+            target.add(recipe);
+        }
     }
 
     @Override

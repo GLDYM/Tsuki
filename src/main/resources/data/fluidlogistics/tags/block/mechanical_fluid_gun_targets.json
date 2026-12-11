@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:cooking_pot",
+    "tsuki:fermenter",
+    "tsuki:distiller",
+    "tsuki:maple_cauldron"
+  ]
+}

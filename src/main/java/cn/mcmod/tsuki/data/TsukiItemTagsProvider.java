@@ -207,13 +207,15 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
         this.tag(TsukiItemTags.DRINK_GLASSES).add(
                 DrinkRegistry.GLASS_CUP.get(),
                 DrinkRegistry.COLLINS_GLASS.get());
-        this.tag(TsukiItemTags.SHAKER_OUTPUT_COUNT)
-                .add(FoodRegistry.FOODSET.get(TsukiFoodSet.SODA_WATER).get(),
-                        FoodRegistry.FOODSET.get(TsukiFoodSet.BLACKCURRANT_JUICE).get(),
-                        FoodRegistry.FOODSET.get(TsukiFoodSet.ORANGE_JUICE).get(),
-                        FoodRegistry.FOODSET.get(TsukiFoodSet.LEMON_JUICE).get(),
-                        FoodRegistry.FOODSET.get(TsukiFoodSet.LIME_JUICE).get(),
-                        FoodRegistry.FOODSET.get(TsukiFoodSet.COLA).get());
+        // Kaleidoscope Tavern spirits are recognised dynamically by TavernShakerCompat
+        // (BottleBlockItem + brew level), so no hard-coded item list is needed here.
+        var shakerTag = this.tag(TsukiItemTags.SHAKER_OUTPUT_COUNT);
+        shakerTag.add(FoodRegistry.FOODSET.get(TsukiFoodSet.SODA_WATER).get(),
+                FoodRegistry.FOODSET.get(TsukiFoodSet.BLACKCURRANT_JUICE).get(),
+                FoodRegistry.FOODSET.get(TsukiFoodSet.ORANGE_JUICE).get(),
+                FoodRegistry.FOODSET.get(TsukiFoodSet.LEMON_JUICE).get(),
+                FoodRegistry.FOODSET.get(TsukiFoodSet.LIME_JUICE).get(),
+                FoodRegistry.FOODSET.get(TsukiFoodSet.COLA).get());
         DrinkRegistry.ALCOHOLS.values().forEach(item -> this.tag(TsukiItemTags.SHAKER_OUTPUT_COUNT).add(item.get()));
         DrinkRegistry.COCKTAILS.entrySet().stream()
                 .filter(entry -> entry.getKey().isAlcoholic())
@@ -267,7 +269,8 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
                 .forEach(bottle -> this.tag(TsukiItemTags.DRINK_CONTAINERS).add(bottle.get()));
         DrinkRegistry.WINE_BOTTLES.values().forEach(bottle -> this.tag(TsukiItemTags.WINE_BOTTLES).add(bottle.get()));
         this.tag(TsukiItemTags.NATTO).add(FoodRegistry.FOODSET.get(TsukiFoodSet.NATTO).get());
-        this.tag(TsukiItemTags.SHRIMP).add(FoodRegistry.FOODSET.get(TsukiFoodSet.SHRIMP).get());
+        this.tag(TsukiItemTags.SHRIMP).add(FoodRegistry.FOODSET.get(TsukiFoodSet.SHRIMP).get())
+                .addOptional(ResourceLocation.parse("crabbersdelight:shrimp"));
         this.tag(TsukiItemTags.FISHCAKE)
                 .add(FoodRegistry.FOODSET.get(TsukiFoodSet.FISHCAKE).get())
                 .add(FoodRegistry.FOODSET.get(TsukiFoodSet.CHIKUWA).get())
@@ -307,9 +310,11 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
         this.tag(TsukiItemTags.CROPS_GRAPE).add(FoodRegistry.FOODSET.get(TsukiFoodSet.GRAPE).get());
         this.tag(TsukiItemTags.CROPS_HOP).add(ItemRegistry.MATERIALS.get(TsukiNormalItemSet.HOP).get());
         this.tag(TsukiItemTags.GREEN_TEA_LEAVES)
-                .add(ItemRegistry.MATERIALS.get(TsukiNormalItemSet.GREEN_TEA_LEAVES).get());
+                .add(ItemRegistry.MATERIALS.get(TsukiNormalItemSet.GREEN_TEA_LEAVES).get())
+                .addOptional(ResourceLocation.parse("youkaishomecoming:green_tea_leaves"));
         this.tag(TsukiItemTags.BLACK_TEA_LEAVES)
-                .add(ItemRegistry.MATERIALS.get(TsukiNormalItemSet.BLACK_TEA_LEAVES).get());
+                .add(ItemRegistry.MATERIALS.get(TsukiNormalItemSet.BLACK_TEA_LEAVES).get())
+                .addOptional(ResourceLocation.parse("youkaishomecoming:black_tea_leaves"));
         this.tag(TsukiItemTags.CROPS_RICE).add(ItemRegistry.RICE_SEEDS.get());
         this.tag(TsukiItemTags.CROPS_TARO).add(ItemRegistry.TARO.get());
         this.tag(TsukiItemTags.VEGETABLES_CABBAGE).add(FoodRegistry.FOODSET.get(TsukiFoodSet.CABBAGE).get());
@@ -413,6 +418,8 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
                 ArmorToolRegistry.SOLDIER_BOOTS_GRAY.get(),
                 ArmorToolRegistry.SOLDIER_BOOTS_BLACK.get());
         this.registerForgeTags();
+        this.registerYoukaiCompatTags();
+        this.registerFishingCompatTags();
     }
 
     private void registerForgeTags() {
@@ -661,6 +668,101 @@ public class TsukiItemTagsProvider extends ItemTagsProvider {
         this.tag(TsukiItemTags.FOOT_ARMOR)
                 .addTag(TsukiItemTags.SAMURAI_BOOTS)
                 .addTag(TsukiItemTags.SOLDIER_BOOTS);
+    }
+
+
+    private void registerYoukaiCompatTags() {
+        this.tag(TsukiItemTags.TEA_LEAVES_GREEN)
+                .addTag(TsukiItemTags.GREEN_TEA_LEAVES)
+                .addOptional(ResourceLocation.parse("youkaishomecoming:green_tea_leaves"));
+        this.tag(TsukiItemTags.TEA_LEAVES_BLACK)
+                .addTag(TsukiItemTags.BLACK_TEA_LEAVES)
+                .addOptional(ResourceLocation.parse("youkaishomecoming:black_tea_leaves"));
+        this.tag(TsukiItemTags.TEA_LEAVES)
+                .addTag(TsukiItemTags.TEA_LEAVES_GREEN)
+                .addTag(TsukiItemTags.TEA_LEAVES_BLACK);
+
+        this.tag(TsukiItemTags.FOODS_RAW_FISH).addTag(TsukiItemTags.RAW_FISHES);
+        this.tag(TsukiItemTags.FOODS_COOKED_FISH).addTag(TsukiItemTags.COOKED_FISHES);
+        this.tag(TsukiItemTags.FOODS_RICE).addTag(TsukiItemTags.RICE);
+        this.tag(TsukiItemTags.FOODS_BREAD).addTag(TsukiItemTags.BREAD);
+        this.tag(TsukiItemTags.FOODS_CABBAGE).addTag(TsukiItemTags.CROPS_CABBAGE);
+        this.tag(TsukiItemTags.FOODS_ONION).addTag(TsukiItemTags.CROPS_ONION);
+        this.tag(TsukiItemTags.FOODS_TOMATO).addTag(TsukiItemTags.CROPS_TOMATO);
+        // Do not reference #c:dough here: Kaleidoscope Cookery's #c:dough references
+        // #c:foods/dough, which would make the two tags form a cycle and fail to load.
+        this.tag(TsukiItemTags.FOODS_DOUGH)
+                .addTag(TsukiItemTags.DOUGH_WHEAT)
+                .addTag(TsukiItemTags.DOUGH_BUCKWHEAT)
+                .addTag(TsukiItemTags.DOUGH_RICE);
+        this.tag(TsukiItemTags.FOODS_EGGS).addTag(TsukiItemTags.EGGS);
+        this.tag(TsukiItemTags.MILKS).addTag(TsukiItemTags.MILK);
+        this.tag(TsukiItemTags.FOODS_MILK).addTag(TsukiItemTags.MILK);
+
+        this.tag(TsukiItemTags.CROPS_CUCUMBER)
+                .addOptional(ResourceLocation.parse("youkaishomecoming:cucumber"));
+        this.tag(TsukiItemTags.CROPS_SOYBEAN)
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:soybean"));
+        this.tag(TsukiItemTags.CROPS_REDBEAN)
+                .addOptional(ResourceLocation.parse("youkaishomecoming:redbean"));
+        this.tag(TsukiItemTags.CROPS_GRAPE)
+                .addOptionalTag(ResourceLocation.parse("c:fruits/grape"));
+        this.tag(TsukiItemTags.FRUITS)
+                .addOptionalTag(ResourceLocation.parse("c:fruits/grape"));
+
+        this.tag(TsukiItemTags.RAW_FISHES)
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:raw_tuna"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:raw_crab"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:raw_eel"));
+        this.tag(TsukiItemTags.COOKED_FISHES)
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:cooked_tuna"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:cooked_crab"))
+                .addOptionalTag(ResourceLocation.parse("youkaishomecoming:cooked_eel"));
+
+        this.tag(TsukiItemTags.YOUKAI_COOKED_RICE)
+                .add(FoodRegistry.CUISINES.get(TsukiCuisineSet.RICE_COOKED).get());
+        this.tag(TsukiItemTags.YOUKAI_NATTOU)
+                .add(FoodRegistry.FOODSET.get(TsukiFoodSet.NATTO).get());
+    }
+
+
+    private void registerFishingCompatTags() {
+        this.tag(TsukiItemTags.RAW_FISHES)
+                .addOptionalTag(ResourceLocation.parse("crabbersdelight:raw_seafood"))
+                .addOptionalTag(ResourceLocation.parse("tide:fish"))
+                .addOptional(ResourceLocation.parse("aquaculture:atlantic_cod"))
+                .addOptional(ResourceLocation.parse("aquaculture:blackfish"))
+                .addOptional(ResourceLocation.parse("aquaculture:pacific_halibut"))
+                .addOptional(ResourceLocation.parse("aquaculture:atlantic_halibut"))
+                .addOptional(ResourceLocation.parse("aquaculture:atlantic_herring"))
+                .addOptional(ResourceLocation.parse("aquaculture:pink_salmon"))
+                .addOptional(ResourceLocation.parse("aquaculture:pollock"))
+                .addOptional(ResourceLocation.parse("aquaculture:rainbow_trout"))
+                .addOptional(ResourceLocation.parse("aquaculture:bayad"))
+                .addOptional(ResourceLocation.parse("aquaculture:boulti"))
+                .addOptional(ResourceLocation.parse("aquaculture:capitaine"))
+                .addOptional(ResourceLocation.parse("aquaculture:synodontis"))
+                .addOptional(ResourceLocation.parse("aquaculture:smallmouth_bass"))
+                .addOptional(ResourceLocation.parse("aquaculture:bluegill"))
+                .addOptional(ResourceLocation.parse("aquaculture:brown_trout"))
+                .addOptional(ResourceLocation.parse("aquaculture:carp"))
+                .addOptional(ResourceLocation.parse("aquaculture:catfish"))
+                .addOptional(ResourceLocation.parse("aquaculture:gar"))
+                .addOptional(ResourceLocation.parse("aquaculture:muskellunge"))
+                .addOptional(ResourceLocation.parse("aquaculture:perch"))
+                .addOptional(ResourceLocation.parse("aquaculture:arapaima"))
+                .addOptional(ResourceLocation.parse("aquaculture:piranha"))
+                .addOptional(ResourceLocation.parse("aquaculture:tambaqui"))
+                .addOptional(ResourceLocation.parse("aquaculture:brown_shrooma"))
+                .addOptional(ResourceLocation.parse("aquaculture:red_shrooma"))
+                .addOptional(ResourceLocation.parse("aquaculture:red_grouper"))
+                .addOptional(ResourceLocation.parse("aquaculture:tuna"));
+        this.tag(TsukiItemTags.COOKED_FISHES)
+                .addOptionalTag(ResourceLocation.parse("tide:cooked_fish"))
+                .addOptional(ResourceLocation.parse("aquaculture:fish_fillet_cooked"));
+        this.tag(TsukiItemTags.SLICES_RAW_FISHES)
+                .addOptional(ResourceLocation.parse("aquaculture:fish_fillet_raw"))
+                .addOptional(ResourceLocation.parse("tide:fish_slice"));
     }
 
     public String getName() {

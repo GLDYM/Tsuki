@@ -19,6 +19,7 @@ import cn.mcmod.tsuki.compat.farmersdelight.FDCookingPotCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCChoppingBoardCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCPotCompat;
 import cn.mcmod.tsuki.compat.kaleidoscope.KCCookingPotCompat;
+import cn.mcmod.tsuki.compat.kaleidoscopetavern.TavernShakerCompat;
 import cn.mcmod.tsuki.init.RecipeTypeRegistry;
 import cn.mcmod.tsuki.init.block.BlockRegistry;
 import cn.mcmod.tsuki.init.item.ArmorToolRegistry;
@@ -62,20 +63,9 @@ public class ModEmiPlugin implements EmiPlugin {
             registry.addRecipe(EmiCookingPotRecipe.of(holder.id(), holder.value()));
         }
 
-        List<CookingPotRecipe> fdRecipes = new ArrayList<>(FDCookingPotCompat.getAllForJei(mc.level));
-        for (CookingPotRecipe recipe : fdRecipes) {
-            registry.addRecipe(EmiCookingPotRecipe.of(toSyncId(recipe.getId()), recipe));
-        }
-
-        List<CookingPotRecipe> kcRecipes = new ArrayList<>(KCCookingPotCompat.getAllForJei(mc.level));
-        for (CookingPotRecipe recipe : kcRecipes) {
-            registry.addRecipe(EmiCookingPotRecipe.of(toSyncId(recipe.getId()), recipe));
-        }
-
-        List<CookingPotRecipe> kcPotRecipes = new ArrayList<>(KCPotCompat.getAllForJei(mc.level));
-        for (CookingPotRecipe recipe : kcPotRecipes) {
-            registry.addRecipe(EmiCookingPotRecipe.of(toSyncId(recipe.getId()), recipe));
-        }
+        addMissingCookingRecipes(registry, mc, FDCookingPotCompat.getAllForJei(mc.level));
+        addMissingCookingRecipes(registry, mc, KCCookingPotCompat.getAllForJei(mc.level));
+        addMissingCookingRecipes(registry, mc, KCPotCompat.getAllForJei(mc.level));
 
         for (RecipeHolder<StoneMortarRecipe> holder : registry.getRecipeManager()
                 .getAllRecipesFor(RecipeTypeRegistry.STONE_MORTAR_RECIPE_TYPE.get())) {
@@ -95,6 +85,9 @@ public class ModEmiPlugin implements EmiPlugin {
         for (RecipeHolder<ShakerRecipe> holder : registry.getRecipeManager()
                 .getAllRecipesFor(RecipeTypeRegistry.SHAKER_RECIPE_TYPE.get())) {
             registry.addRecipe(EmiShakerRecipe.of(holder.id(), holder.value()));
+        }
+        for (ShakerRecipe recipe : TavernShakerCompat.getAllForJei(mc.level)) {
+            registry.addRecipe(EmiShakerRecipe.of(toSyncId(recipe.getId()), recipe));
         }
 
         for (RecipeHolder<ChoppingRecipe> holder : registry.getRecipeManager()
@@ -133,6 +126,15 @@ public class ModEmiPlugin implements EmiPlugin {
         registry.addWorkstation(EmiTataraRecipe.CATEGORY, EmiStack.of(ArmorToolRegistry.STEEL_HAMMER.get()));
         registry.addWorkstation(EmiTataraRecipe.CATEGORY, EmiStack.of(ArmorToolRegistry.SAKURA_HAMMER.get()));
         registry.addWorkstation(VanillaEmiRecipeCategories.CRAFTING, EmiStack.of(Items.CRAFTING_TABLE));
+    }
+
+    private static void addMissingCookingRecipes(EmiRegistry registry, Minecraft mc, List<CookingPotRecipe> candidates) {
+        for (CookingPotRecipe recipe : candidates) {
+            if (recipe.getId() != null && mc.level.getRecipeManager().byKey(recipe.getId()).isPresent()) {
+                continue;
+            }
+            registry.addRecipe(EmiCookingPotRecipe.of(toSyncId(recipe.getId()), recipe));
+        }
     }
 
     private static ResourceLocation toSyncId(ResourceLocation id) {

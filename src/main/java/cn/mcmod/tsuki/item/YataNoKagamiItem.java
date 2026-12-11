@@ -8,7 +8,6 @@ import net.minecraft.world.item.TooltipFlag;
 
 import java.util.List;
 
-/** The Yata no Kagami is a Curios charm that grants player noclip. */
 public class YataNoKagamiItem extends Item {
     public YataNoKagamiItem(Properties properties) {
         super(properties);

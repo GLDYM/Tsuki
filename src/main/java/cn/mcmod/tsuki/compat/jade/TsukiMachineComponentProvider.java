@@ -5,6 +5,7 @@ import cn.mcmod.tsuki.block.entity.CookingPotBlockEntity;
 import cn.mcmod.tsuki.block.entity.DistillerBlockEntity;
 import cn.mcmod.tsuki.block.entity.FermenterBlockEntity;
 import cn.mcmod.tsuki.block.entity.ShakerBlockEntity;
+import cn.mcmod.tsuki.block.entity.StoneMortarBlockEntity;
 import cn.mcmod.tsuki.item.drink.ShakerDataHelper;
 import net.minecraft.ChatFormatting;
 import net.minecraft.nbt.CompoundTag;
@@ -74,6 +75,12 @@ public class TsukiMachineComponentProvider implements IBlockComponentProvider, I
 
         if (accessor.getBlockEntity() instanceof ShakerBlockEntity shaker) {
             addShakerRows(tooltip, shaker);
+            return;
+        }
+
+        if (accessor.getBlockEntity() instanceof StoneMortarBlockEntity mortar) {
+            int[] progress = readProgress(accessor, mortar.getRecipeTime(), mortar.getRecipeTimeTotal());
+            addStoneMortarRows(tooltip, mortar, progress[0], progress[1]);
         }
     }
 
@@ -149,6 +156,22 @@ public class TsukiMachineComponentProvider implements IBlockComponentProvider, I
         if (!requiredContainer.isEmpty()) {
             addItemWithLabel(tooltip, requiredContainer, Component.translatable("tsuki.jade.shaker.container"));
         }
+    }
+
+    private static void addStoneMortarRows(ITooltip tooltip, StoneMortarBlockEntity blockEntity,
+            int recipeTime, int recipeTimeTotal) {
+        ItemStackHandler inventory = blockEntity.getInventory();
+        List<ItemStack> inputs = new ArrayList<>();
+        List<ItemStack> outputs = new ArrayList<>();
+        for (int slot = 0; slot < 4; slot++) {
+            inputs.add(inventory.getStackInSlot(slot));
+        }
+        for (int slot = 4; slot < 6; slot++) {
+            outputs.add(inventory.getStackInSlot(slot));
+        }
+        addItems(tooltip, inputs);
+        addItems(tooltip, outputs);
+        addProgressBar(tooltip, recipeTime, recipeTimeTotal);
     }
 
     private static void addItems(ITooltip tooltip, List<ItemStack> stacks) {
@@ -257,6 +280,11 @@ public class TsukiMachineComponentProvider implements IBlockComponentProvider, I
         if (accessor.getBlockEntity() instanceof CookingPotBlockEntity cookingPot) {
             data.putInt(DATA_RECIPE_TIME, cookingPot.getRecipeTime());
             data.putInt(DATA_RECIPE_TIME_TOTAL, cookingPot.getRecipeTimeTotal());
+            return;
+        }
+        if (accessor.getBlockEntity() instanceof StoneMortarBlockEntity mortar) {
+            data.putInt(DATA_RECIPE_TIME, mortar.getRecipeTime());
+            data.putInt(DATA_RECIPE_TIME_TOTAL, mortar.getRecipeTimeTotal());
         }
     }
 

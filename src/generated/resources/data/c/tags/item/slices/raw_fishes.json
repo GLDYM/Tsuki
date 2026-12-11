@@ -3,6 +3,14 @@
     "tsuki:machined_bonito",
     "tsuki:machined_fish",
     "#c:slices/raw_fishes/cod",
-    "#c:slices/raw_fishes/salmon"
+    "#c:slices/raw_fishes/salmon",
+    {
+      "id": "aquaculture:fish_fillet_raw",
+      "required": false
+    },
+    {
+      "id": "tide:fish_slice",
+      "required": false
+    }
   ]
 }

@@ -1,5 +1,6 @@
 package cn.mcmod.tsuki.block.entity;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
@@ -68,6 +69,51 @@ public class ChoppingBoardBlockEntity extends SyncedBlockEntity {
 
     public int getRecipeTime() {
         return recipeTime;
+    }
+
+    /**
+     * Server-side automation variant used by Maid Restaurant. Unlike
+     * {@link #processStoredItemUsingTool(ItemStack, Player)}, this returns the
+     * result stacks instead of spawning them into the world, so a maid can put
+     * them directly into its inventory.
+     */
+    public List<ItemStack> processStoredItemUsingToolForAutomation(ItemStack toolStack) {
+        if (level == null) {
+            return List.of();
+        }
+        Optional<ChoppingRecipe> matchingRecipe = getMatchingRecipe(new RecipeWrapper(inventory), toolStack, null);
+        if (matchingRecipe.isEmpty()) {
+            return List.of();
+        }
+
+        ChoppingRecipe recipe = matchingRecipe.get();
+        this.recipeTimeTotal = recipe.getRecipeTime();
+        if (toolStack.isDamageableItem()) {
+            toolStack.setDamageValue(toolStack.getDamageValue() + 1);
+            if (toolStack.getDamageValue() >= toolStack.getMaxDamage()) {
+                toolStack.setCount(0);
+            }
+        }
+        playProcessingSound(toolStack, getStoredItem());
+        if (this.recipeTime < recipeTimeTotal - 1) {
+            this.recipeTime++;
+            return List.of();
+        }
+
+        List<ItemStack> results = new ArrayList<>();
+        ItemStack result = recipe.getResultItem(level.registryAccess()).copy();
+        if (!result.isEmpty()) {
+            results.add(result);
+        }
+        if (recipe.getByproducts() != null) {
+            for (ItemStack byproduct : recipe.rollByproducts(level.random, 0)) {
+                if (!byproduct.isEmpty()) {
+                    results.add(byproduct.copy());
+                }
+            }
+        }
+        removeItem();
+        return results;
     }
 
     public boolean processStoredItemUsingTool(ItemStack toolStack, @Nullable Player player) {

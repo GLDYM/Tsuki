@@ -1,0 +1,55 @@
+{
+  "replace": false,
+  "values": {
+    "tsuki:kakeziku": [
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 5,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:sensus"
+      }
+    ],
+    "tsuki:samurai_illager": [
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:humanus"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:ordo"
+      }
+    ],
+    "tsuki:seat": [
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 1,
+        "aspect": "thaumaturge:vacuos"
+      }
+    ]
+  }
+}

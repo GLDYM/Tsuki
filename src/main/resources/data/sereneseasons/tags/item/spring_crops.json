@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tsuki:cabbage_seeds",
+    "tsuki:radish_seeds",
+    "tsuki:onion_seeds",
+    "tsuki:rapeseeds",
+    "tsuki:buckwheat",
+    "tsuki:sunflower_seeds",
+    "tsuki:vanilla_seeds",
+    "tsuki:hop",
+    "tsuki:sakura_sapling",
+    "tsuki:ume_sapling"
+  ]
+}
